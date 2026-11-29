@@ -11,6 +11,10 @@
     {
       "city": "London",
       "tz": "Europe/London"
+    },
+    {
+      "city": "Thimphu",
+      "tz": "Asia/Thimphu"
     }
   ]
 }
