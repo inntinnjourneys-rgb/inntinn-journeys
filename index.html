@@ -1594,6 +1594,11 @@ var SQ="https://images.squarespace-cdn.com/content/v1/5873354420099ec947da1d0a/"
 var UN="https://images.unsplash.com/";
 function sized(u,w){
   if(!u) return "";
+  // A path from the CMS media library, or any absolute URL we did not write:
+  // hand it back untouched. This is what an uploaded image looks like.
+  if(u.charAt(0)==="/") return u;
+  // A bare Unsplash photo id, which is how the seed content stores them.
+  if(u.indexOf("photo-")===0) return UN+u+"?auto=format&fit=crop&w="+w+"&q=80";
   if(u.indexOf("images.unsplash.com")>-1) return u+"?auto=format&fit=crop&w="+w+"&q=80";
   if(u.indexOf("squarespace-cdn.com")>-1) return u+"?format="+w+"w";
   return u;
@@ -1910,7 +1915,7 @@ function guideHTML(b){
     b.paras.forEach(function(t){h+='<p>'+t+'</p>'});
     if(b.image){
       h+='<figure class="sp-fig"><div class="shot"><img loading="lazy" alt="" '+
-         'src="https://images.unsplash.com/'+b.image+'?auto=format&fit=crop&w=1240&h=698&q=80" '+
+         'src="'+sized(b.image,1240)+'" '+
          'onerror="this.parentNode.style.display=\'none\'"></div>'+
          (b.caption?'<figcaption>'+b.caption+'</figcaption>':'')+'</figure>';
     }
@@ -1950,7 +1955,7 @@ function openGuide(countryKey,slug){
   document.getElementById('spTitle').textContent=g.title;
   document.getElementById('spStandfirst').textContent=g.standfirst;
   document.getElementById('spHero').style.backgroundImage=
-    "url('https://images.unsplash.com/"+g.hero+"?auto=format&fit=crop&w=2200&q=80')";
+    "url('"+sized(g.hero,2200)+"')";
   var cc=document.getElementById('spCrumbCountry');
   cc.textContent=g.country;cc.onclick=function(){openCountry(countryKey)};
   document.getElementById('spCrumbHere').textContent=g.title;
@@ -1998,7 +2003,7 @@ function openCountry(key){
   document.getElementById('cpLede').textContent=c.lede;
   document.getElementById('cpWhen').textContent=c.when;
   document.getElementById('cpHero').style.backgroundImage=
-    "url('https://images.unsplash.com/"+c.img+"?auto=format&fit=crop&w=2000&q=80')";
+    "url('"+sized(c.img,2000)+"')";
   [['stay','cpStay'],['shape','cpShape']].forEach(function(f){
     var ul=document.getElementById(f[1]);ul.innerHTML='';
     c[f[0]].forEach(function(t){var li=document.createElement('li');li.textContent=t;ul.appendChild(li)});

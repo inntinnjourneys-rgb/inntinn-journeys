@@ -88,10 +88,20 @@
     });
   }
 
+  /* The footer is cloned into every overlay by the main script, and the
+     overlays sit EARLIER in the document than the real footer. So a plain
+     document.querySelector(".foot-desk") returns a hidden clone, and the
+     visible footer never updates — which is why Site edits appeared to do
+     nothing. Apply to every footer instead. */
+  function eachFooter(fn) {
+    var footers = document.querySelectorAll("footer");
+    if (!footers.length) return;
+    Array.prototype.forEach.call(footers, fn);
+  }
+
   function drawDesks(desks) {
-    var row = document.querySelector(".desks");
-    if (!row || !desks || !desks.length) return;
-    row.innerHTML = desks.map(function (d) {
+    if (!desks || !desks.length) return;
+    var html = desks.map(function (d) {
       return '<div class="desk" data-tz="' + esc(d.tz) + '">' +
         '<svg width="80" height="80" viewBox="0 0 80 80" aria-hidden="true">' +
         '<circle class="dial" cx="40" cy="40" r="37" stroke-width="1"></circle>' +
@@ -105,25 +115,79 @@
         '<circle class="pivot" cx="40" cy="40" r="1.8"></circle></svg>' +
         "<span>" + esc(d.city) + "</span><small>--:--</small></div>";
     }).join("");
+    eachFooter(function (foot) {
+      var row = foot.querySelector(".desks");
+      if (row) row.innerHTML = html;
+    });
     if (typeof tickDesks === "function") tickDesks();
   }
 
   function drawContact(c) {
     if (!c) return;
-    var set = function (sel, v) {
-      var el = document.querySelector(sel);
-      if (el && v) el.textContent = v;
-    };
-    set(".foot-desk", c.deskName);
-    var lines = document.querySelectorAll(".foot-brand .foot-line");
-    if (lines[0] && c.address) lines[0].querySelector("span").innerHTML = esc(c.address).replace(/\n/g, "<br>");
-    if (lines[1] && c.phone) { var a = lines[1].querySelector("a"); a.textContent = c.phone; a.href = "tel:" + c.phone.replace(/[^+\d]/g, ""); }
-    if (lines[2] && c.email) { var m = lines[2].querySelector("a"); m.textContent = c.email; m.href = "mailto:" + c.email; }
-    if (lines[3] && c.whatsapp) { var w = lines[3].querySelector("a"); w.textContent = c.whatsapp; }
-    var note = document.querySelector(".apply-note");
-    if (note && c.applyNote) note.textContent = c.applyNote;
-    var badges = document.querySelector(".foot-badges");
-    if (badges && c.badges) badges.innerHTML = c.badges.map(function (b) { return "<span>" + esc(b.label) + "</span>"; }).join("");
+    eachFooter(function (foot) {
+      var desk = foot.querySelector(".foot-desk");
+      if (desk && c.deskName) desk.textContent = c.deskName;
+
+      var lines = foot.querySelectorAll(".foot-brand .foot-line");
+      if (lines[0] && c.address) {
+        var sp = lines[0].querySelector("span");
+        if (sp) sp.innerHTML = esc(c.address).replace(/\n/g, "<br>");
+      }
+      if (lines[1] && c.phone) {
+        var a = lines[1].querySelector("a");
+        if (a) { a.textContent = c.phone; a.href = "tel:" + c.phone.replace(/[^+\d]/g, ""); }
+      }
+      if (lines[2] && c.email) {
+        var m = lines[2].querySelector("a");
+        if (m) { m.textContent = c.email; m.href = "mailto:" + c.email; }
+      }
+      if (lines[3] && c.whatsapp) {
+        var w = lines[3].querySelector("a");
+        if (w) {
+          w.textContent = c.whatsapp;
+          w.href = "https://wa.me/" + c.whatsapp.replace(/[^\d]/g, "");
+        }
+      }
+
+      var note = foot.querySelector(".apply-note");
+      if (note && c.applyNote) note.textContent = c.applyNote;
+
+      var badges = foot.querySelector(".foot-badges");
+      if (badges && c.badges && c.badges.length) {
+        badges.innerHTML = c.badges.map(function (b) {
+          return "<span>" + esc(b.label) + "</span>";
+        }).join("");
+      }
+
+      // Social links: match each anchor by its aria-label.
+      if (c.social && c.social.length) {
+        c.social.forEach(function (s) {
+          if (!s.url) return;
+          var sel = '.foot-social a[aria-label="' +
+                    s.network.charAt(0).toUpperCase() + s.network.slice(1) + '"]';
+          var el = foot.querySelector(sel);
+          if (el) { el.href = s.url; el.target = "_blank"; el.rel = "noopener"; }
+        });
+      }
+    });
+  }
+
+  function drawLegal(legal) {
+    if (!legal || !legal.documents || !legal.documents.length) return;
+    // The footer link grid carries fixed labels; match them to documents by
+    // title so renaming one in the CMS renames it on the site.
+    eachFooter(function (foot) {
+      var links = foot.querySelectorAll(".foot-links a");
+      Array.prototype.forEach.call(links, function (a) {
+        var label = a.textContent.trim().toLowerCase();
+        legal.documents.forEach(function (d) {
+          if (d.title && d.title.trim().toLowerCase() === label && d.slug) {
+            a.setAttribute("data-legal", d.slug);
+          }
+        });
+      });
+    });
+    window.LEGAL = legal.documents;
   }
 
   function ready(fn) {
@@ -137,7 +201,8 @@
       loadFolder("guides"),
       loadFolder("properties"),
       getJSON("/content/pages/desks.json").catch(function () { return null; }),
-      getJSON("/content/pages/contact.json").catch(function () { return null; })
+      getJSON("/content/pages/contact.json").catch(function () { return null; }),
+      getJSON("/content/pages/legal.json").catch(function () { return null; })
     ]).then(function (res) {
       var countries = res[0].filter(Boolean),
           guides    = res[1].filter(Boolean),
@@ -158,6 +223,7 @@
       drawList();
       drawDesks(res[3] && res[3].desks);
       drawContact(res[4]);
+      drawLegal(res[5]);
       document.documentElement.setAttribute("data-content", "ready");
     }).catch(function (e) {
       console.error("Content failed to load:", e);
