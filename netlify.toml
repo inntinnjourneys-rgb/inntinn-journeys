@@ -44,10 +44,12 @@
   [headers.values]
     Cache-Control = "public, max-age=31536000, immutable"
 
+# The loader is small and changes with the renderers. Caching it for an hour
+# means a deploy can appear to do nothing while the browser runs the old copy.
 [[headers]]
   for = "/js/*"
   [headers.values]
-    Cache-Control = "public, max-age=3600"
+    Cache-Control = "public, max-age=0, must-revalidate"
 
 # The vendored editor bundle is version-pinned by its folder, so cache it.
 [[headers]]
