@@ -13,10 +13,6 @@
       "tz": "Asia/Thimphu"
     },
     {
-      "city": "Colombo",
-      "tz": "Asia/Colombo"
-    },
-    {
       "city": "London",
       "tz": "Europe/London"
     }
