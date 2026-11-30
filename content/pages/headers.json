@@ -1,0 +1,57 @@
+{
+  "destinations": {
+    "eyebrow": "Private journeys · Limited circles",
+    "title": "Destinations",
+    "lede": "Places we travel ourselves. Open the map, or read the list.",
+    "image": "photo-1523496922380-91d5afba98a3",
+    "menuNote": "Every property is visited by us before a member is sent to it."
+  },
+  "journeys": {
+    "eyebrow": "Private journeys · Limited circles",
+    "title": "Our Journeys",
+    "lede": "Every journey we arrange starts from one of four things: the occasion, the interest, the company or the pace. Begin with whichever fits.",
+    "image": "https://images.pexels.com/photos/28843967/pexels-photo-28843967.jpeg",
+    "menuNote": "Shaped by the occasion, the interest, the company or the pace.",
+    "ctaHeading": "Begin with a conversation",
+    "ctaText": "Tell us who is travelling and what the journey is for, and we will come back with a first outline."
+  },
+  "exclusive": {
+    "eyebrow": "Access, held on behalf of members",
+    "title": "Exclusive",
+    "lede": "The arrangements that change a journey: private aircraft and carriages, private openings, whole houses, and the far ends of the map.",
+    "image": "photo-1528154291023-a6525fabe5b4",
+    "menuNote": "Access we hold on behalf of members, not available on request alone.",
+    "ctaHeading": "Request this for your journey",
+    "ctaText": "Tell us what you have in mind and we will tell you honestly what is possible."
+  },
+  "about": {
+    "eyebrow": "Inntinn Journeys",
+    "title": "About Us",
+    "lede": "Who we are, how we work, and how the Circle comes together.",
+    "image": "photo-1415045384817-2f9cf7f2ed79",
+    "menuNote": "Inntinn comes from Scottish Gaelic: mind, intention, awareness.",
+    "ctaHeading": "Begin with a conversation",
+    "ctaText": "Tell us a little about how you like to travel, and we will take it from there."
+  },
+  "journal": {
+    "eyebrow": "The Journal",
+    "title": "Letters from the Road",
+    "lede": "Occasional letters on places, people and journeys worth knowing.",
+    "image": "photo-1415045384817-2f9cf7f2ed79",
+    "menuNote": "Occasional letters on places, people, and journeys worth knowing.",
+    "ctaHeading": "Begin with a conversation",
+    "ctaText": "If something here has started a plan, tell us and we will shape the rest around it."
+  },
+  "properties": {
+    "ctaHeading": "We are ready when you are",
+    "ctaText": "Every stay we arrange is one we can speak for. Tell us the occasion and we will shape the rest around it."
+  },
+  "contact": {
+    "menuNote": "Membership is by application and by introduction."
+  },
+  "sitemap": {
+    "eyebrow": "Inntinn Journeys",
+    "title": "Sitemap",
+    "lede": "Every page on the site, in one place."
+  }
+}

@@ -375,12 +375,422 @@ collections:
           - { label: Publication, name: cite, widget: string }
 
   # ===================================================================
+  # OUR JOURNEYS — one entry per journey type. Each becomes a landing
+  # page, appears in the Our Journeys menu under its group, and (if
+  # "Show on home page" is ticked) in the home carousel.
+  # ===================================================================
+  - name: journeys
+    label: "Our Journeys"
+    label_singular: "Journey"
+    folder: content/journeys
+    create: true
+    delete: true
+    slug: "{{fields.key}}"
+    extension: json
+    format: json
+    identifier_field: title
+    summary: "{{group}} — {{title}}"
+    sortable_fields: [title, group, order]
+    editor: { preview: false }
+    fields:
+      - { label: "Key", name: key, widget: string,
+          pattern: ['^[a-z0-9-]+$', "Lower case letters, numbers and hyphens only"],
+          hint: "e.g. honeymoons. The file name and the link. Do not change it after publishing." }
+      - { label: "Title", name: title, widget: string }
+      - label: "Group"
+        name: group
+        widget: select
+        options: [Occasion, Interest, Company, Pace]
+      - { label: "Order within the group", name: order, widget: number, value_type: int, default: 10 }
+      - { label: "Show on home page", name: home, widget: boolean, default: false,
+          hint: "The home carousel is designed for six. Tick six." }
+      - { label: "Home page order", name: homeOrder, widget: number, value_type: int, required: false }
+      - { label: "Hero image", name: img, widget: image }
+      - { label: "One-line positioning", name: lede, widget: text }
+      - { label: "Paragraphs", name: paras, widget: list, min: 1, max: 4,
+          field: { label: Paragraph, name: text, widget: text } }
+      - { label: "How we shape it", name: arrange, widget: list, min: 2, max: 6,
+          field: { label: Point, name: point, widget: string } }
+      - { label: "Where it works best", name: countries, widget: relation, collection: countries,
+          search_fields: [name, key], value_field: key, display_fields: [name],
+          multiple: true, min: 1, max: 6 }
+
+  # ===================================================================
+  # EXCLUSIVE — one entry per service. Each becomes a landing page with
+  # its own call to action, and appears in the Exclusive menu.
+  # ===================================================================
+  - name: exclusives
+    label: "Exclusive"
+    label_singular: "Exclusive service"
+    folder: content/exclusives
+    create: true
+    delete: true
+    slug: "{{fields.key}}"
+    extension: json
+    format: json
+    identifier_field: title
+    summary: "{{group}} — {{title}}"
+    sortable_fields: [title, group, order]
+    editor: { preview: false }
+    fields:
+      - { label: "Key", name: key, widget: string,
+          pattern: ['^[a-z0-9-]+$', "Lower case letters, numbers and hyphens only"] }
+      - { label: "Title", name: title, widget: string }
+      - label: "Group"
+        name: group
+        widget: select
+        options: [Private, Access, Buyouts, Expedition]
+      - { label: "Order within the group", name: order, widget: number, value_type: int, default: 10 }
+      - { label: "Hero image", name: img, widget: image }
+      - { label: "One-line positioning", name: lede, widget: text }
+      - { label: "Paragraphs", name: paras, widget: list, min: 1, max: 4,
+          field: { label: Paragraph, name: text, widget: text } }
+      - { label: "What we arrange", name: arrange, widget: list, min: 2, max: 6,
+          field: { label: Point, name: point, widget: string } }
+      - { label: "Where it applies", name: countries, widget: relation, collection: countries,
+          search_fields: [name, key], value_field: key, display_fields: [name],
+          multiple: true, required: false, max: 6 }
+      - { label: "Call to action line", name: cta, widget: text,
+          hint: "One sentence above the Request Invitation button." }
+
+  # ===================================================================
+  # JOURNAL — the blog. Categories mirror the reference site.
+  # Read time is worked out from the text; there is no field for it.
+  # ===================================================================
+  - name: journal
+    label: "Journal"
+    label_singular: "Article"
+    folder: content/journal
+    create: true
+    delete: true
+    slug: "{{fields.slug}}"
+    extension: json
+    format: json
+    identifier_field: title
+    summary: "{{category}} — {{title}} ({{date}})"
+    sortable_fields: [date, title, category]
+    editor: { preview: false }
+    fields:
+      - { label: "Slug", name: slug, widget: string,
+          pattern: ['^[a-z0-9-]+$', "Lower case letters, numbers and hyphens only"] }
+      - { label: "Title", name: title, widget: string }
+      - label: "Category"
+        name: category
+        widget: select
+        options: [Destinations, Guides, Interests, News, Properties, Reviews]
+      - { label: "Date", name: date, widget: datetime, format: "YYYY-MM-DD",
+          date_format: "YYYY-MM-DD", time_format: false }
+      - { label: "Author", name: author, widget: string, default: "Inntinn Journeys Editorial" }
+      - { label: "Banner note", name: flag, widget: string, required: false,
+          hint: "Leave empty on real articles. Only for samples and placeholders." }
+      - { label: "Hero image", name: hero, widget: image }
+      - { label: "Excerpt", name: excerpt, widget: text,
+          hint: "Shown on the Journal card and under the title. One or two sentences." }
+      - label: "Body"
+        name: body
+        widget: list
+        min: 1
+        max: 40
+        fields:
+          - { label: "Kind", name: kind, widget: select, default: p,
+              options: [{label: "Paragraph", value: p}, {label: "Heading", value: h2}, {label: "Pull quote", value: quote}] }
+          - { label: "Text", name: text, widget: text }
+      - label: "Related"
+        name: related
+        widget: list
+        required: false
+        max: 4
+        hint: "Links shown under the article to a destination, journey, Exclusive service or property."
+        fields:
+          - { label: "Links to", name: kind, widget: select,
+              options: [country, journey, exclusive, property] }
+          - { label: "Key", name: key, widget: string,
+              hint: "The key of the destination, journey or service. For a property, the destination key." }
+          - { label: "Property slug", name: slug, widget: string, required: false,
+              hint: "Only for properties." }
+          - { label: "Label", name: label, widget: string }
+
+  # ===================================================================
+  # ABOUT US — one entry per page, grouped in the About Us menu.
+  # The page with key "testimonials" also lists the Testimonials below.
+  # ===================================================================
+  - name: about
+    label: "About Us"
+    label_singular: "About page"
+    folder: content/about
+    create: true
+    delete: true
+    slug: "{{fields.key}}"
+    extension: json
+    format: json
+    identifier_field: title
+    summary: "{{group}} — {{title}}"
+    sortable_fields: [title, group, order]
+    editor: { preview: false }
+    fields:
+      - { label: "Key", name: key, widget: string,
+          pattern: ['^[a-z0-9-]+$', "Lower case letters, numbers and hyphens only"] }
+      - { label: "Title", name: title, widget: string }
+      - label: "Group"
+        name: group
+        widget: select
+        options: ["The practice", "The Circle", "Working with us"]
+      - { label: "Order within the group", name: order, widget: number, value_type: int, default: 10 }
+      - { label: "Hero image", name: img, widget: image }
+      - { label: "One-line summary", name: lede, widget: text }
+      - { label: "Banner note", name: flag, widget: string, required: false,
+          hint: "Leave empty on finished pages." }
+      - label: "Body"
+        name: body
+        widget: list
+        min: 1
+        max: 80
+        fields:
+          - { label: "Kind", name: kind, widget: select, default: p,
+              options: [{label: "Paragraph", value: p}, {label: "Heading", value: h2},
+                        {label: "Bulleted list (one item per line)", value: list}, {label: "Pull quote", value: quote}] }
+          - { label: "Text", name: text, widget: text }
+
+  # ===================================================================
+  # TESTIMONIALS — published only with the client's written consent.
+  # Entries marked as samples show a visible "Sample" label on the site.
+  # ===================================================================
+  - name: testimonials
+    label: "Testimonials"
+    label_singular: "Testimonial"
+    folder: content/testimonials
+    create: true
+    delete: true
+    slug: "{{fields.key}}"
+    extension: json
+    format: json
+    identifier_field: attribution
+    summary: "{{attribution}} ({{date}})"
+    sortable_fields: [date]
+    editor: { preview: false }
+    fields:
+      - { label: "Key", name: key, widget: string,
+          pattern: ['^[a-z0-9-]+$', "Lower case letters, numbers and hyphens only"] }
+      - { label: "Quote", name: quote, widget: text,
+          hint: "The client's own words. You may shorten them, but not change their meaning." }
+      - { label: "Attribution", name: attribution, widget: string,
+          hint: "How the client agreed to be named, e.g. 'Ananya and Rohan, Mumbai'." }
+      - { label: "Journey", name: journey, widget: string, required: false }
+      - { label: "Date", name: date, widget: datetime, format: "YYYY-MM-DD",
+          date_format: "YYYY-MM-DD", time_format: false }
+      - { label: "Client has agreed in writing to publication", name: consent, widget: boolean, default: false,
+          hint: "Required. A testimonial is shown only when this is ticked. Keep the written consent on file." }
+      - { label: "Sample (not a real testimonial)", name: sample, widget: boolean, default: false,
+          hint: "Samples show a visible Sample label. Delete them before launch." }
+
+  # ===================================================================
+  # LEGAL — Privacy Policy, Terms, Booking Conditions, Cookie Policy.
+  # Change these only on legal advice. Update the date on every change.
+  # ===================================================================
+  - name: legal
+    label: "Legal documents"
+    label_singular: "Legal document"
+    folder: content/legal
+    create: true
+    delete: false
+    slug: "{{fields.slug}}"
+    extension: json
+    format: json
+    identifier_field: title
+    summary: "{{title}} — updated {{updated}}"
+    editor: { preview: false }
+    fields:
+      - { label: "Slug", name: slug, widget: string,
+          pattern: ['^[a-z0-9-]+$', "Lower case letters, numbers and hyphens only"],
+          hint: "Do not change: the footer links to privacy-policy, terms-and-conditions, booking-conditions and cookie-policy." }
+      - { label: "Title", name: title, widget: string }
+      - { label: "Order", name: order, widget: number, value_type: int, default: 9 }
+      - { label: "Last updated", name: updated, widget: datetime, format: "YYYY-MM-DD",
+          date_format: "YYYY-MM-DD", time_format: false }
+      - { label: "Banner note", name: flag, widget: string, required: false,
+          hint: "Remove 'Draft pending legal review' once the document has been approved." }
+      - { label: "Summary", name: summary, widget: text }
+      - label: "Body"
+        name: body
+        widget: list
+        min: 1
+        max: 80
+        fields:
+          - { label: "Kind", name: kind, widget: select, default: p,
+              options: [{label: "Paragraph", value: p}, {label: "Heading", value: h2},
+                        {label: "Bulleted list (one item per line)", value: list}, {label: "Pull quote", value: quote}] }
+          - { label: "Text", name: text, widget: text }
+
+  # ===================================================================
   # SITE — single entries. Fixed fields, no create or delete.
   # ===================================================================
   - name: pages
     label: Site
     editor: { preview: false }
     files:
+      # -------------------------------------------------------------
+      # The home page: every word and image on it.
+      # -------------------------------------------------------------
+      - name: home
+        label: "Home page"
+        file: content/pages/home.json
+        fields:
+          - label: "Search & sharing"
+            name: seo
+            widget: object
+            collapsed: true
+            fields:
+              - { label: "Page title (search results and browser tab)", name: title, widget: string,
+                  hint: "Around 50–60 characters." }
+              - { label: "Description (search results)", name: description, widget: text,
+                  hint: "Around 150–160 characters." }
+              - { label: "Title when shared", name: shareTitle, widget: string }
+              - { label: "Description when shared", name: shareDescription, widget: text }
+              - { label: "Image when shared", name: shareImage, widget: image, hint: "1200 x 630." }
+          - label: Hero
+            name: hero
+            widget: object
+            fields:
+              - { label: Heading, name: heading, widget: string,
+                  hint: "Wrap words in *asterisks* for the champagne accent." }
+              - { label: Introduction, name: lede, widget: text, hint: "Inline marks: *italic*, **bold**, [link text](#section). A new line becomes a line break." }
+              - { label: "Main button", name: primaryCta, widget: string }
+              - { label: "Second button", name: secondaryCta, widget: string }
+              - { label: "Tags under the buttons", name: tags, widget: list, min: 1, max: 4,
+                  field: { label: Tag, name: tag, widget: string } }
+              - { label: "Slideshow photographs", name: slides, widget: list, min: 3, max: 5,
+                  field: { label: Photograph, name: image, widget: image },
+                  hint: "Three to five. Bright, wide photographs work best; the words sit on the left." }
+          - label: "The three pillars"
+            name: pillars
+            widget: list
+            min: 3
+            max: 3
+            hint: "Exactly three. The icons are fixed by position: compass, shield, globe."
+            fields:
+              - { label: Title, name: title, widget: string }
+              - { label: "One line", name: text, widget: text }
+              - { label: Photograph, name: image, widget: image }
+          - label: "Quote"
+            name: quote
+            widget: object
+            fields:
+              - { label: Quote, name: text, widget: text, hint: "Typographic quotation marks are added for you." }
+              - { label: Attribution, name: attribution, widget: string }
+          - label: "Our Journeys section"
+            name: journeys
+            widget: object
+            hint: "The cards themselves come from Our Journeys: tick 'Show on home page' there."
+            fields:
+              - { label: Label, name: label, widget: string }
+              - { label: Heading, name: heading, widget: string }
+              - { label: "Link under the cards", name: linkLabel, widget: string }
+          - label: "Our Philosophy section"
+            name: philosophy
+            widget: object
+            fields:
+              - { label: Label, name: label, widget: string }
+              - { label: Heading, name: heading, widget: text, hint: "A new line becomes a line break." }
+              - { label: Paragraphs, name: paras, widget: list, min: 1, max: 5,
+                  field: { label: Paragraph, name: text, widget: text }, hint: "Inline marks: *italic*, **bold**, [link text](#section). A new line becomes a line break." }
+              - { label: "Link text", name: ctaLabel, widget: string }
+              - { label: Photograph, name: image, widget: image }
+          - label: "Our Mark panel"
+            name: mark
+            widget: object
+            fields:
+              - { label: Label, name: label, widget: string }
+              - { label: "Short phrase", name: phrase, widget: string, hint: "Inline marks: *italic*, **bold**, [link text](#section). A new line becomes a line break." }
+              - { label: Story, name: story, widget: list, min: 1, max: 3,
+                  field: { label: Paragraph, name: text, widget: text } }
+
+      # -------------------------------------------------------------
+      # Page headers, menu notes and closing calls to action.
+      # -------------------------------------------------------------
+      - name: headers
+        label: "Page headers & menu notes"
+        file: content/pages/headers.json
+        fields:
+          - label: "Destinations"
+            name: destinations
+            widget: object
+            collapsed: true
+            fields:
+              - { label: Eyebrow, name: eyebrow, widget: string }
+              - { label: Title, name: title, widget: string }
+              - { label: "One-line introduction", name: lede, widget: text }
+              - { label: "Header image", name: image, widget: image }
+              - { label: "Note in the menu panel", name: menuNote, widget: string }
+          - label: "Our Journeys"
+            name: journeys
+            widget: object
+            collapsed: true
+            fields:
+              - { label: Eyebrow, name: eyebrow, widget: string }
+              - { label: Title, name: title, widget: string }
+              - { label: "One-line introduction", name: lede, widget: text }
+              - { label: "Header image", name: image, widget: image }
+              - { label: "Note in the menu panel", name: menuNote, widget: string }
+              - { label: "Closing call — heading", name: ctaHeading, widget: string }
+              - { label: "Closing call — text", name: ctaText, widget: text }
+          - label: "Exclusive"
+            name: exclusive
+            widget: object
+            collapsed: true
+            fields:
+              - { label: Eyebrow, name: eyebrow, widget: string }
+              - { label: Title, name: title, widget: string }
+              - { label: "One-line introduction", name: lede, widget: text }
+              - { label: "Header image", name: image, widget: image }
+              - { label: "Note in the menu panel", name: menuNote, widget: string }
+              - { label: "Closing call — heading", name: ctaHeading, widget: string }
+              - { label: "Closing call — text", name: ctaText, widget: text }
+          - label: "About Us"
+            name: about
+            widget: object
+            collapsed: true
+            fields:
+              - { label: Eyebrow, name: eyebrow, widget: string }
+              - { label: Title, name: title, widget: string }
+              - { label: "One-line introduction", name: lede, widget: text }
+              - { label: "Header image", name: image, widget: image }
+              - { label: "Note in the menu panel", name: menuNote, widget: string }
+              - { label: "Closing call — heading", name: ctaHeading, widget: string }
+              - { label: "Closing call — text", name: ctaText, widget: text }
+          - label: "Journal"
+            name: journal
+            widget: object
+            collapsed: true
+            fields:
+              - { label: Eyebrow, name: eyebrow, widget: string }
+              - { label: Title, name: title, widget: string }
+              - { label: "One-line introduction", name: lede, widget: text }
+              - { label: "Header image", name: image, widget: image }
+              - { label: "Note in the menu panel", name: menuNote, widget: string }
+              - { label: "Closing call — heading", name: ctaHeading, widget: string }
+              - { label: "Closing call — text", name: ctaText, widget: text }
+          - label: "Property pages"
+            name: properties
+            widget: object
+            collapsed: true
+            fields:
+              - { label: "Closing call — heading", name: ctaHeading, widget: string }
+              - { label: "Closing call — text", name: ctaText, widget: text }
+          - label: "Contact menu panel"
+            name: contact
+            widget: object
+            collapsed: true
+            fields:
+              - { label: "Note in the menu panel", name: menuNote, widget: string }
+          - label: Sitemap
+            name: sitemap
+            widget: object
+            collapsed: true
+            fields:
+              - { label: Eyebrow, name: eyebrow, widget: string }
+              - { label: Title, name: title, widget: string }
+              - { label: "One-line introduction", name: lede, widget: text }
+
       - name: contact
         label: "Contact & footer"
         file: content/pages/contact.json
@@ -420,16 +830,3 @@ collections:
               - { label: City, name: city, widget: string }
               - { label: "Time zone", name: tz, widget: string,
                   hint: "IANA format: Asia/Kolkata, Asia/Thimphu, Europe/London. The clock hands are worked out from this." }
-
-      - name: legal
-        label: "Legal & policies"
-        file: content/pages/legal.json
-        fields:
-          - label: Documents
-            name: documents
-            widget: list
-            max: 8
-            fields:
-              - { label: Title, name: title, widget: string }
-              - { label: Slug, name: slug, widget: string }
-              - { label: Body, name: body, widget: markdown }

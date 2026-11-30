@@ -7,7 +7,7 @@ const fs = require('fs'), path = require('path');
 const root = path.join(__dirname, '..', 'content');
 const out = path.join(root, '_index');
 fs.mkdirSync(out, { recursive: true });
-['countries', 'guides', 'properties'].forEach(function (dir) {
+['countries', 'guides', 'properties', 'journeys', 'exclusives', 'journal', 'about', 'legal', 'testimonials'].forEach(function (dir) {
   const d = path.join(root, dir);
   if (!fs.existsSync(d)) return;
   const names = fs.readdirSync(d)

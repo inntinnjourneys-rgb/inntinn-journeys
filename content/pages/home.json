@@ -1,0 +1,71 @@
+{
+  "seo": {
+    "title": "Inntinn Journeys | Curated Luxury Travel Memberships",
+    "description": "Curated luxury access for India’s affluent travellers — private, verified, experience-first. Inntinn Journeys designs intentional journeys exclusively for our members.",
+    "shareTitle": "Inntinn Journeys — private journeys, limited circles",
+    "shareDescription": "Curated luxury access for discerning travellers, to places we have visited ourselves.",
+    "shareImage": "/assets/social/og-default.png"
+  },
+  "hero": {
+    "heading": "Curated luxury access for India’s most *discerning travellers*",
+    "lede": "Inntinn Journeys designs private, verified, experience-first journeys exclusively for our members. Rarity lies not only in places, but in access, perspective, and pace — we favour intimacy over scale, depth over display, and the [cultivated experience](#philosophy) over the merely spectacular.",
+    "primaryCta": "Request Invitation",
+    "secondaryCta": "Explore Journeys",
+    "tags": [
+      "Private Journeys",
+      "Limited Circles",
+      "Select Destinations"
+    ],
+    "slides": [
+      "https://images.pexels.com/photos/3155693/pexels-photo-3155693.jpeg",
+      "photo-1694366454450-7979697bab21",
+      "photo-1523496922380-91d5afba98a3",
+      "photo-1758692513983-ebf181d2ec2a"
+    ]
+  },
+  "pillars": [
+    {
+      "title": "Intention",
+      "text": "Travel as a deliberate act of perception — never mere movement.",
+      "image": "photo-1616207133639-cd5e4db9859f"
+    },
+    {
+      "title": "Verification",
+      "text": "A members-only circle where every traveller is known to us.",
+      "image": "photo-1778694276945-a3ee92331709"
+    },
+    {
+      "title": "Without Boundaries",
+      "text": "Exceptional places worldwide, joined by sensibility, not geography.",
+      "image": "photo-1512100356356-de1b84283e18"
+    }
+  ],
+  "quote": {
+    "text": "Travel, when approached with intention, becomes not just a passage through destinations, but a deeper understanding of them — and of oneself.",
+    "attribution": "Inntinn Journeys"
+  },
+  "journeys": {
+    "label": "Our Journeys",
+    "heading": "Designed around the moments that matter",
+    "linkLabel": "See all of Our Journeys"
+  },
+  "philosophy": {
+    "label": "Our Philosophy",
+    "heading": "Intentional journeys\nand small circles",
+    "paras": [
+      "We are often asked what Inntinn means. The word comes from Scottish Gaelic and refers to the **mind, intention, and awareness** — the inner compass that shapes how one experiences the world.",
+      "At Inntinn Journeys, travel is regarded not as mere movement across geography, but as a **deliberate act of perception**. We believe the finest journeys begin long before departure, in the quiet formation of curiosity and purpose.",
+      "Our philosophy rests on the idea that **rarity lies not only in places, but in access, perspective, and pace**. We favour intimacy over scale, depth over display, and the cultivated experience over the merely spectacular. Each itinerary is crafted to be intentional, thoughtful, personal, and enduring."
+    ],
+    "ctaLabel": "Begin the Conversation",
+    "image": "photo-1506905925346-21bda4d32df4"
+  },
+  "mark": {
+    "label": "Our Mark",
+    "phrase": "An *i*, a *j* — and if you look closely, a smile.",
+    "story": [
+      "Our mark is drawn from the two letters we answer to — the *i* and *j* of Inntinn Journeys — set down in a single, unhurried stroke of the hand. Look once, and you see a monogram. Look again, and it looks back: two dots for eyes, a flowing line beneath them, the suggestion of a face mid-smile.",
+      "This is no accident. Inntinn means *mind, intention, awareness* — and awareness, at its warmest, is simply the world noticing you noticing it. The mark is our reminder that every journey we design should end the way it begins in this insignia: with quiet delight."
+    ]
+  }
+}

@@ -1,11 +1,14 @@
 # =====================================================================
 # netlify.toml — Inntinn Journeys
-# Static site. There is no build step: Netlify serves this folder as is.
+# Static site with one small build step (tools/build.js) that writes the CMS
+# content into index.html. No framework, no dependencies.
 # =====================================================================
 
 [build]
   publish = "."
-  command = ""
+  # Rebuilds the content indexes and writes the CMS content into index.html
+  # on every deploy. This line overrides whatever is set in the dashboard.
+  command = "node tools/build.js"
 
 [build.environment]
   NODE_VERSION = "20"

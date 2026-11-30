@@ -99,95 +99,22 @@
     Array.prototype.forEach.call(footers, fn);
   }
 
-  function drawDesks(desks) {
-    if (!desks || !desks.length) return;
-    var html = desks.map(function (d) {
-      return '<div class="desk" data-tz="' + esc(d.tz) + '">' +
-        '<svg width="80" height="80" viewBox="0 0 80 80" aria-hidden="true">' +
-        '<circle class="dial" cx="40" cy="40" r="37" stroke-width="1"></circle>' +
-        '<text class="ijmark" x="40" y="48" text-anchor="middle">IJ</text>' +
-        '<line class="tick" x1="40" y1="5" x2="40" y2="10" stroke-width="1"></line>' +
-        '<line class="tick" x1="75" y1="40" x2="70" y2="40" stroke-width="1"></line>' +
-        '<line class="tick" x1="40" y1="75" x2="40" y2="70" stroke-width="1"></line>' +
-        '<line class="tick" x1="5" y1="40" x2="10" y2="40" stroke-width="1"></line>' +
-        '<line class="hand hour" x1="40" y1="40" x2="40" y2="26" stroke-width="1.8"></line>' +
-        '<line class="hand min" x1="40" y1="40" x2="40" y2="20" stroke-width="1.2"></line>' +
-        '<circle class="pivot" cx="40" cy="40" r="1.8"></circle></svg>' +
-        "<span>" + esc(d.city) + "</span><small>--:--</small></div>";
-    }).join("");
-    eachFooter(function (foot) {
-      var row = foot.querySelector(".desks");
-      if (row) row.innerHTML = html;
+  function applyRegions(home, headers, more) {
+    if (!window.CMSRender || (!home && !headers)) return;
+    var now = CMSRender.hash(home, headers, more);
+    if (document.documentElement.getAttribute("data-cms-hash") === now) return;
+    var map = CMSRender.regions(home, headers, more);
+    document.querySelectorAll("[data-cms]").forEach(function (el) {
+      var k = el.getAttribute("data-cms");
+      if (Object.prototype.hasOwnProperty.call(map, k)) el.innerHTML = map[k];
     });
+    if (home && home.seo) {
+      if (home.seo.title) document.title = home.seo.title;
+      var d = document.querySelector('meta[name="description"]');
+      if (d && home.seo.description) d.setAttribute("content", home.seo.description);
+    }
+    document.documentElement.setAttribute("data-cms-hash", now);
     if (typeof tickDesks === "function") tickDesks();
-  }
-
-  function drawContact(c) {
-    if (!c) return;
-    eachFooter(function (foot) {
-      var desk = foot.querySelector(".foot-desk");
-      if (desk && c.deskName) desk.textContent = c.deskName;
-
-      var lines = foot.querySelectorAll(".foot-brand .foot-line");
-      if (lines[0] && c.address) {
-        var sp = lines[0].querySelector("span");
-        if (sp) sp.innerHTML = esc(c.address).replace(/\n/g, "<br>");
-      }
-      if (lines[1] && c.phone) {
-        var a = lines[1].querySelector("a");
-        if (a) { a.textContent = c.phone; a.href = "tel:" + c.phone.replace(/[^+\d]/g, ""); }
-      }
-      if (lines[2] && c.email) {
-        var m = lines[2].querySelector("a");
-        if (m) { m.textContent = c.email; m.href = "mailto:" + c.email; }
-      }
-      if (lines[3] && c.whatsapp) {
-        var w = lines[3].querySelector("a");
-        if (w) {
-          w.textContent = c.whatsapp;
-          w.href = "https://wa.me/" + c.whatsapp.replace(/[^\d]/g, "");
-        }
-      }
-
-      var note = foot.querySelector(".apply-note");
-      if (note && c.applyNote) note.textContent = c.applyNote;
-
-      var badges = foot.querySelector(".foot-badges");
-      if (badges && c.badges && c.badges.length) {
-        badges.innerHTML = c.badges.map(function (b) {
-          return "<span>" + esc(b.label) + "</span>";
-        }).join("");
-      }
-
-      // Social links: match each anchor by its aria-label.
-      if (c.social && c.social.length) {
-        c.social.forEach(function (s) {
-          if (!s.url) return;
-          var sel = '.foot-social a[aria-label="' +
-                    s.network.charAt(0).toUpperCase() + s.network.slice(1) + '"]';
-          var el = foot.querySelector(sel);
-          if (el) { el.href = s.url; el.target = "_blank"; el.rel = "noopener"; }
-        });
-      }
-    });
-  }
-
-  function drawLegal(legal) {
-    if (!legal || !legal.documents || !legal.documents.length) return;
-    // The footer link grid carries fixed labels; match them to documents by
-    // title so renaming one in the CMS renames it on the site.
-    eachFooter(function (foot) {
-      var links = foot.querySelectorAll(".foot-links a");
-      Array.prototype.forEach.call(links, function (a) {
-        var label = a.textContent.trim().toLowerCase();
-        legal.documents.forEach(function (d) {
-          if (d.title && d.title.trim().toLowerCase() === label && d.slug) {
-            a.setAttribute("data-legal", d.slug);
-          }
-        });
-      });
-    });
-    window.LEGAL = legal.documents;
   }
 
   function ready(fn) {
@@ -202,8 +129,30 @@
       loadFolder("properties"),
       getJSON("/content/pages/desks.json").catch(function () { return null; }),
       getJSON("/content/pages/contact.json").catch(function () { return null; }),
-      getJSON("/content/pages/legal.json").catch(function () { return null; })
+      loadFolder("legal").catch(function () { return []; }),
+      // The three newer collections fail soft: a missing folder must never
+      // take the destinations down with it.
+      loadFolder("journeys").catch(function () { return []; }),
+      loadFolder("exclusives").catch(function () { return []; }),
+      loadFolder("journal").catch(function () { return []; }),
+      loadFolder("about").catch(function () { return []; }),
+      loadFolder("testimonials").catch(function () { return []; }),
+      getJSON("/content/pages/home.json").catch(function () { return null; }),
+      getJSON("/content/pages/headers.json").catch(function () { return null; })
     ]).then(function (res) {
+      var home = res[11], headers = res[12];
+      // Headers and contact first: the menus and page builders read them.
+      if (typeof HEADERS === "object" && headers) {
+        Object.keys(headers).forEach(function (k) { HEADERS[k] = headers[k]; });
+      }
+      if (typeof CONTACT === "object" && res[4]) {
+        Object.keys(res[4]).forEach(function (k) { CONTACT[k] = res[4][k]; });
+      }
+      applyRegions(home, headers, {
+        journeys: (res[6] || []).filter(Boolean),
+        contact: res[4] || null,
+        desks: (res[3] && res[3].desks) || null
+      });
       var countries = res[0].filter(Boolean),
           guides    = res[1].filter(Boolean),
           props     = res[2].filter(Boolean);
@@ -221,9 +170,27 @@
 
       drawPins();
       drawList();
-      drawDesks(res[3] && res[3].desks);
-      drawContact(res[4]);
-      drawLegal(res[5]);
+      if (typeof LEGAL === "object") {
+        (res[5] || []).filter(Boolean).forEach(function (d) { if (d.slug) LEGAL[d.slug] = d; });
+      }
+      if (typeof ABOUT === "object") {
+        (res[9] || []).filter(Boolean).forEach(function (a) { if (a.key) ABOUT[a.key] = a; });
+      }
+      if (typeof TESTIMONIALS === "object") {
+        (res[10] || []).filter(Boolean).forEach(function (t) { TESTIMONIALS.push(t); });
+      }
+
+      if (typeof JOURNEYS === "object") {
+        (res[6] || []).filter(Boolean).forEach(function (j) { if (j.key) JOURNEYS[j.key] = j; });
+      }
+      if (typeof EXCLUSIVES === "object") {
+        (res[7] || []).filter(Boolean).forEach(function (x) { if (x.key) EXCLUSIVES[x.key] = x; });
+      }
+      if (typeof JOURNAL === "object") {
+        (res[8] || []).filter(Boolean).forEach(function (a) { if (a.slug) JOURNAL.push(a); });
+      }
+      if (typeof rebuildMenus === "function") rebuildMenus();
+      if (typeof wireHomeJourneys === "function") wireHomeJourneys();
       document.documentElement.setAttribute("data-content", "ready");
     }).catch(function (e) {
       console.error("Content failed to load:", e);

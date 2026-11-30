@@ -7,12 +7,40 @@ Netlify redeploys, and the change is live.
 
 ---
 
+## 0. How content reaches the page
+
+**Every word and photograph on the site comes from the CMS.** Nothing that
+an editor would want to change is typed into the code.
+
+- Pages that open inside the site (destinations, guides, properties,
+  journeys, Exclusive, Journal, About, legal) are drawn from `/content` by
+  the browser when they open.
+- The home page, the page headers, the footer and the home carousel are
+  **marked regions** in `index.html`:
+
+      <h1 data-cms="hero.heading"><!--cms:hero.heading-->…<!--/cms:hero.heading--></h1>
+
+  On every deploy, `tools/build.js` writes the CMS content into each region,
+  so the deployed page carries real text for search engines and link
+  previews. The browser then checks the content is current and redraws
+  only if something changed after the build.
+- **Never edit between the `<!--cms:…-->` markers.** That text is
+  generated and is overwritten on the next deploy. Change it in the CMS.
+- What stays in code, deliberately: the design, the page structure, the
+  navigation names, button and field labels, the hexagon motif, the map
+  outline, and the consent wording on the forms (change that only on legal
+  advice).
+
+The renderer that does this lives in `js/cms-render.js` and is shared by the
+build step and the browser, so the two can never disagree.
+
 ## 1. Folder map
 
 ```
 .
 ├── index.html              the whole site: markup, styles, behaviour
 ├── js/
+│   ├── cms-render.js       turns CMS content into HTML (build and browser)
 │   └── content-loader.js   fetches /content and fills the page
 ├── content/                everything the CMS writes
 │   ├── countries/          one file per destination (20)
@@ -169,7 +197,55 @@ Rules worth telling your editors once:
 
 ---
 
-## 6. Adding a destination
+## 6. Our Journeys, Exclusive and the Journal
+
+Three collections, each producing real pages:
+
+- **Our Journeys** (`content/journeys/`) — one entry per journey. It appears
+  in the Our Journeys menu under its group (Occasion, Interest, Company,
+  Pace), gets its own landing page, and links to the destinations listed in
+  *Where it works best*. Tick **Show on home page** on exactly six to choose
+  the home carousel; **Home page order** sets their order.
+- **Exclusive** (`content/exclusives/`) — one entry per service, grouped
+  Private, Access, Buyouts, Expedition, each with its own call-to-action line.
+- **Journal** (`content/journal/`) — articles in six categories: Destinations,
+  Guides, Interests, News, Properties, Reviews. Read time is worked out from
+  the text, so there is no field for it. *Related* links an article to a
+  destination, journey, Exclusive service or property.
+
+Adding to any of them works like destinations: publish, and make sure the
+build command `node tools/reindex.js` is set so the index picks it up.
+
+## 7. About Us, Testimonials and the legal documents
+
+- **About Us** (`content/about/`) — one entry per page, grouped The practice,
+  The Circle, Working with us. The page with key `testimonials` also lists
+  the entries from the Testimonials collection.
+- **Testimonials** (`content/testimonials/`) — a testimonial appears only when
+  *Client has agreed in writing to publication* is ticked. Keep the written
+  consent on file. The three entries shipped are visible samples and must be
+  deleted before launch.
+- **Legal documents** (`content/legal/`) — Privacy Policy, Terms & Conditions,
+  Booking Conditions and Cookie Policy. They are drafts: each carries the
+  banner *Draft pending legal review* until counsel approves it. Change them
+  only on legal advice, update the date each time, and do not change the
+  slugs, which the footer links to.
+- **Sitemap** — built automatically from everything in the CMS.
+
+## 8. Photographs
+
+Images can come from three places, and the site handles all three:
+
+- **Your own uploads** through the CMS Media tab — always the best choice.
+- **Unsplash** — store the photo id, e.g. `photo-1633503750131-068cee6ef258`.
+- **Pexels** — store the image address without its query string, e.g.
+  `https://images.pexels.com/photos/3320032/pexels-photo-3320032.jpeg`.
+
+The site adds the right size to each automatically. Use only images that are
+free for commercial use: the Unsplash and Pexels licences allow it, but
+anything from the paid Unsplash+ library does not.
+
+## 9. Adding a destination
 
 1. **Destinations — countries → New.** Fill `key`, name, region, latitude and
    longitude, hero image, and the four text fields. Publish.
@@ -180,7 +256,7 @@ A property needs its `countryKey` to match an existing country's `key`.
 
 ---
 
-## 7. Making the index files automatic
+## 10. Making the index files automatic
 
 Add `tools/reindex.js` (included) and set the Netlify build command to:
 
@@ -193,7 +269,7 @@ files from whatever is in the folders, so editors never think about it.
 
 ---
 
-## 8. Checking the CMS is actually wired to the site
+## 11. Checking the CMS is actually wired to the site
 
 Three checks, in order. Each one isolates a different link in the chain.
 
@@ -218,7 +294,27 @@ new line should be there. If the commit appears in GitHub but the site does
 not change, the deploy is still running or the content cache headers were
 removed from `netlify.toml`.
 
-## 9. Known limitations, stated plainly
+## 12. If a deploy appears to do nothing
+
+Check you are not running a cached script. `/js/content-loader.js` is
+referenced with a `?v=` suffix in `index.html` — **bump that number whenever
+you change the loader**, otherwise returning visitors keep the old copy.
+`netlify.toml` also sets `must-revalidate` on `/js/*` so this cannot happen
+silently again.
+
+A useful tell: fetching a file in the console with a cache-buster shows the
+new version while the page is still *executing* the old one. Confirm what is
+running by its behaviour, not by fetching the file.
+
+## 13. A note on the footer
+
+The footer is cloned into each overlay page so that header and footer match
+everywhere. The clones sit earlier in the document than the real footer, so
+any script touching the footer must loop over `document.querySelectorAll
+("footer")` rather than taking the first match — otherwise it updates a
+hidden copy and the visible one never changes.
+
+## 14. Known limitations, stated plainly
 
 - **One URL.** Every destination and property is a view inside `index.html`,
   so none of them can be linked to, bookmarked or ranked separately. For a
@@ -228,5 +324,9 @@ removed from `netlify.toml`.
 - **Property photographs on The Lodge at Wah are hot-linked** from the
   property's own Squarespace CDN. Get written permission and move them into
   `assets/uploads` before launch.
+- **The forms do not send anywhere yet.** The invitation and enquiry forms
+  show "Received" but nothing is stored or emailed. Connect them (Netlify
+  Forms is the simplest route) before launch — the Privacy Policy already
+  describes this processing.
 - **Contact details are placeholders** in `content/pages/contact.json`.
 - **The Mara property is a sample.** Clear its `flag` field or delete it.
