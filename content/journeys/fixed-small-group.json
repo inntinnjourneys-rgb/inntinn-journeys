@@ -1,0 +1,26 @@
+{
+  "key": "fixed-small-group",
+  "title": "Fixed Small-Group",
+  "group": "Company",
+  "order": 4,
+  "home": true,
+  "img": "photo-1523301343968-6a6ebf63c672",
+  "lede": "Set dates, a handful of members, and a route we have travelled ourselves.",
+  "paras": [
+    "Some journeys are better shared. Our fixed small-group departures take a few members at a time on routes we know well, with dates set in advance and the same standard of rooms and guiding as a private trip.",
+    "Groups are kept small enough that nobody waits on anybody. Members can join alone or with a companion, and private extensions can be added either side."
+  ],
+  "arrange": [
+    "Small numbers on every departure",
+    "Routes we have travelled ourselves",
+    "Private extensions before or after",
+    "Members travelling alone welcomed"
+  ],
+  "countries": [
+    "bhutan",
+    "ladakh",
+    "kenya-tanzania",
+    "peru"
+  ],
+  "homeOrder": 6
+}

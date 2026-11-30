@@ -1,0 +1,34 @@
+{
+  "key": "who-the-circle-is-for",
+  "title": "Who the Circle Is For",
+  "group": "The Circle",
+  "order": 2,
+  "img": "photo-1777994404844-a7da5d98a58d",
+  "lede": "We are not the right fit for everyone, and we would rather say so at the start.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "The Circle suits travellers who value pace, privacy and depth: people who would rather see one valley properly than five briefly, and who care more about who is guiding them than about how many places they can list afterwards."
+    },
+    {
+      "kind": "h2",
+      "text": "It tends to suit"
+    },
+    {
+      "kind": "list",
+      "text": "Couples marking something that matters, or simply wanting time together\nFamilies travelling across generations, who need a journey to work for everyone\nExperienced travellers who know what they no longer want\nFirst-timers to a region who want it done properly from the start"
+    },
+    {
+      "kind": "h2",
+      "text": "It is probably not for you if"
+    },
+    {
+      "kind": "list",
+      "text": "The lowest possible price is the main consideration\nYou prefer to see as much as possible in the time available\nYou would rather book everything yourself online"
+    },
+    {
+      "kind": "p",
+      "text": "None of this is a judgement. Those are perfectly good ways to travel; they are simply not what we do well."
+    }
+  ]
+}

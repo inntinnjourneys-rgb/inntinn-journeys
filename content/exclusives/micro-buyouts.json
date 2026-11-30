@@ -1,0 +1,25 @@
+{
+  "key": "micro-buyouts",
+  "title": "Small-Hotel Buyouts",
+  "group": "Buyouts",
+  "order": 2,
+  "img": "https://images.squarespace-cdn.com/content/v1/5873354420099ec947da1d0a/1622023231820-YOMSBK55SBRZDBSKK5E8/The+Lodge+at+Wah.jpg",
+  "lede": "A small hotel taken entirely, so that it becomes your house for the stay.",
+  "paras": [
+    "Many of the most characterful places we use have only a handful of rooms. Taking all of them turns a small hotel into a private house, with its staff and its character intact.",
+    "It suits family gatherings, celebrations and small groups who want privacy without losing the warmth of a place that is used to looking after guests."
+  ],
+  "arrange": [
+    "Small hotels and lodges of a handful of rooms",
+    "Exclusive use with the existing team",
+    "Meals and spaces arranged around the group",
+    "Minimum stays agreed with the property"
+  ],
+  "countries": [
+    "himachal",
+    "sri-lanka",
+    "morocco",
+    "bhutan"
+  ],
+  "cta": "Tell us the dates and the group, and we will ask the right houses."
+}

@@ -1,0 +1,25 @@
+{
+  "key": "villa-estate-buyouts",
+  "title": "Villa & Estate Buyouts",
+  "group": "Buyouts",
+  "order": 1,
+  "img": "photo-1551882547-ff40c63fe5fa",
+  "lede": "The whole house, its staff and its grounds, for the people you choose.",
+  "paras": [
+    "Taking a property whole changes everything about a stay: no other guests, a kitchen that cooks for you, and grounds that are yours to use. For a group it is often better value than the equivalent rooms.",
+    "We find houses and estates that suit the occasion and the numbers, and arrange the staff, the menus and the logistics before you arrive."
+  ],
+  "arrange": [
+    "Villas, estates and houses taken whole",
+    "Staff, chefs and housekeeping arranged",
+    "Menus and activities planned in advance",
+    "Arrivals and departures coordinated for the group"
+  ],
+  "countries": [
+    "italy",
+    "scotland",
+    "india",
+    "morocco"
+  ],
+  "cta": "Tell us the numbers and the occasion, and we will find the house."
+}

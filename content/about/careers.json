@@ -1,0 +1,30 @@
+{
+  "key": "careers",
+  "title": "Careers",
+  "group": "Working with us",
+  "order": 2,
+  "img": "photo-1630587148265-761cbd139043",
+  "lede": "We are a small team, and we rarely advertise roles.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "When we grow, we look for people who care about the details of travel as much as the destinations: people who would rather fix a problem quietly than explain it, and who are good company on a long drive."
+    },
+    {
+      "kind": "h2",
+      "text": "What we value"
+    },
+    {
+      "kind": "list",
+      "text": "First-hand knowledge of the places we work in, or the curiosity to gain it\nPrecision, calm and good judgement under pressure\nWriting that is clear, warm and plain\nDiscretion"
+    },
+    {
+      "kind": "h2",
+      "text": "Getting in touch"
+    },
+    {
+      "kind": "p",
+      "text": "If you think you should work with us, write to care@inntinnjourneys.com with a short note about yourself and the journeys you know best. We read every message, though we cannot always reply when there is no role open."
+    }
+  ]
+}

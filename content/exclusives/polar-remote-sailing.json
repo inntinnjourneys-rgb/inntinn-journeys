@@ -1,0 +1,24 @@
+{
+  "key": "polar-remote-sailing",
+  "title": "Remote Sailing",
+  "group": "Expedition",
+  "order": 1,
+  "img": "photo-1470770841072-f978cf4d019e",
+  "lede": "Small vessels to the far ends of the map, with comfort that makes the distance worthwhile.",
+  "paras": [
+    "Expedition ships and small sailing vessels reach coastlines with no harbour and no road, carrying naturalists and guides with them. The best of them are now properly comfortable.",
+    "We match the vessel to the route and the season, and plan the journey to and from the ship as carefully as the voyage itself."
+  ],
+  "arrange": [
+    "Small expedition ships and sailing vessels",
+    "Routes matched to season and conditions",
+    "Naturalists and specialist guides aboard",
+    "Stays before and after the voyage arranged"
+  ],
+  "countries": [
+    "patagonia",
+    "scotland",
+    "canada"
+  ],
+  "cta": "Tell us the waters you have in mind, and we will match the vessel."
+}

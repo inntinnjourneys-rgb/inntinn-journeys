@@ -1,0 +1,25 @@
+{
+  "key": "anniversaries",
+  "title": "Anniversaries",
+  "group": "Occasion",
+  "order": 5,
+  "home": false,
+  "img": "photo-1689455613365-39fa7720e841",
+  "lede": "An anniversary trip is usually short, which makes every hour of it count for more.",
+  "paras": [
+    "Anniversaries tend to come with less time than honeymoons — a long weekend, a week at most — so the planning goes into removing friction: short transfers, one base, nothing that needs an early alarm.",
+    "Where it suits, we build the trip around a single memory: a place you went together before, or one you have always talked about and never reached."
+  ],
+  "arrange": [
+    "Destinations reachable on a single flight for short trips",
+    "One base, with no packing halfway through",
+    "A return to a meaningful place, if you would like one",
+    "A private dinner on the night itself"
+  ],
+  "countries": [
+    "himachal",
+    "sri-lanka",
+    "france",
+    "bhutan"
+  ]
+}

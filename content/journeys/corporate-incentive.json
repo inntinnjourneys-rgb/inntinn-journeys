@@ -1,0 +1,25 @@
+{
+  "key": "corporate-incentive",
+  "title": "Corporate & Incentive",
+  "group": "Company",
+  "order": 6,
+  "home": false,
+  "img": "photo-1630587148265-761cbd139043",
+  "lede": "A small leadership group, somewhere that rewards the attention it is given.",
+  "paras": [
+    "We do not run conferences. What we arrange are small leadership offsites and incentive trips for a handful of people, where the setting does some of the work.",
+    "Properties are taken whole where possible, so the group has privacy and the agenda can move as the days do. Work is kept to the mornings unless you tell us otherwise."
+  ],
+  "arrange": [
+    "Whole properties for privacy and flexibility",
+    "Meeting space that does not feel like a meeting room",
+    "Agendas that leave afternoons free",
+    "Programmes for partners who come along"
+  ],
+  "countries": [
+    "himachal",
+    "scotland",
+    "morocco",
+    "india"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "key": "skiing",
+  "title": "Skiing",
+  "group": "Interest",
+  "order": 6,
+  "home": false,
+  "img": "photo-1445019980597-93fa8acb246c",
+  "lede": "The best chalets for a given week go a season ahead, and the aspect matters more than the brochure.",
+  "paras": [
+    "A ski week is mostly decided by where you sleep: access to the slopes, which way the house faces, and whether there is a proper kitchen and staff. Those are the properties that go first.",
+    "We book winter in spring, match the resort to the group’s ability rather than its reputation, and arrange guides and lessons before you arrive."
+  ],
+  "arrange": [
+    "Chalets with staff, booked a season ahead",
+    "Resorts matched to the group’s ability",
+    "Guides and instructors arranged before arrival",
+    "Transfers that do not eat the first day"
+  ],
+  "countries": [
+    "france",
+    "canada",
+    "italy"
+  ]
+}

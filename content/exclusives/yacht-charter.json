@@ -1,0 +1,25 @@
+{
+  "key": "yacht-charter",
+  "title": "Yacht Charter",
+  "group": "Private",
+  "order": 3,
+  "img": "photo-1528154291023-a6525fabe5b4",
+  "lede": "A boat as the hotel, and anchorages the day boats never reach.",
+  "paras": [
+    "A crewed yacht turns a coastline into a private itinerary: you move while you sleep and wake somewhere new and quiet. For a group it is often better value than the equivalent rooms ashore.",
+    "We match the vessel and crew to the waters and the party, and plan the route around season and wind rather than a fixed schedule."
+  ],
+  "arrange": [
+    "Crewed yachts and traditional vessels, matched to the waters",
+    "Routes planned around season and conditions",
+    "Chefs and dive or watersports guides aboard where wanted",
+    "Shore days and dinners arranged along the way"
+  ],
+  "countries": [
+    "indonesia",
+    "thailand",
+    "maldives",
+    "italy"
+  ],
+  "cta": "Tell us the coast and the size of the party, and we will find the boat."
+}

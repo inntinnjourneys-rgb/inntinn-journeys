@@ -1,0 +1,59 @@
+{
+  "slug": "what-a-conservancy-changes",
+  "title": "What a Conservancy Changes on Safari",
+  "category": "Interests",
+  "date": "2026-10-09",
+  "author": "Inntinn Journeys Editorial",
+  "hero": "photo-1759767119566-e7dad33d540b",
+  "excerpt": "Why where you sleep matters more than which lodge has the best reviews.",
+  "related": [
+    {
+      "kind": "journey",
+      "key": "wildlife-safari",
+      "label": "Wildlife & Safari"
+    },
+    {
+      "kind": "country",
+      "key": "kenya-tanzania",
+      "label": "Kenya & Tanzania"
+    }
+  ],
+  "body": [
+    {
+      "kind": "p",
+      "text": "The most important safari decision is rarely the lodge. It is whether you sleep inside a national reserve or on a private conservancy beside it."
+    },
+    {
+      "kind": "h2",
+      "text": "Fewer vehicles, by design"
+    },
+    {
+      "kind": "p",
+      "text": "Conservancies typically hold a fixed number of beds against a fixed area of land, so the number of vehicles that can reach any one sighting is small and known. In the busiest reserves there is no such limit."
+    },
+    {
+      "kind": "h2",
+      "text": "What a reserve does not allow"
+    },
+    {
+      "kind": "p",
+      "text": "Night drives and walking safaris are generally permitted on conservancies and not inside the national reserves. Both change how the landscape feels; walking in particular changes its scale entirely."
+    },
+    {
+      "kind": "h2",
+      "text": "Where the money goes"
+    },
+    {
+      "kind": "p",
+      "text": "Many conservancies are leased from local communities, so the fees guests pay support the landowners whose grazing it is. It is one of the more direct ways tourism can pay for conservation."
+    },
+    {
+      "kind": "quote",
+      "text": "Sleep on the conservancy; visit the reserve for the day."
+    },
+    {
+      "kind": "p",
+      "text": "We usually place members on a conservancy and use the reserve itself for a day during the busiest season, rather than the other way round."
+    }
+  ]
+}

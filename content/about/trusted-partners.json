@@ -1,0 +1,31 @@
+{
+  "key": "trusted-partners",
+  "title": "Trusted Partners",
+  "group": "Working with us",
+  "order": 1,
+  "img": "photo-1667987566780-3b31fa5485c8",
+  "lede": "The hotels, guides, ground handlers and specialists who make our journeys possible.",
+  "flag": "Partner names appear here once agreements are in place",
+  "body": [
+    {
+      "kind": "p",
+      "text": "No journey is ours alone. Each one depends on hoteliers, guides, drivers, pilots and local specialists, many of whom we have worked with for years. They are the reason the details hold."
+    },
+    {
+      "kind": "h2",
+      "text": "How we choose partners"
+    },
+    {
+      "kind": "list",
+      "text": "We work with people, not just companies, and we know who will be looking after our members on the ground\nWe favour independent and locally owned businesses wherever they meet our standard\nWe expect fair treatment of staff and communities, and real care for the places involved\nWe review our partners regularly, and we act on what our members tell us"
+    },
+    {
+      "kind": "h2",
+      "text": "Working with us"
+    },
+    {
+      "kind": "p",
+      "text": "If you run a property or a service that you think belongs in our journeys, write to us at care@inntinnjourneys.com. We read everything, and we visit before we recommend."
+    }
+  ]
+}

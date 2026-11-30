@@ -1,0 +1,25 @@
+{
+  "key": "milestone-birthdays",
+  "title": "Milestone Birthdays",
+  "group": "Occasion",
+  "order": 4,
+  "home": false,
+  "img": "photo-1528154291023-a6525fabe5b4",
+  "lede": "A birthday worth travelling for involves more people than an ordinary trip, and less tolerance for things going wrong.",
+  "paras": [
+    "These trips gather family and friends from several cities and ask a place to hold them all for a few days. The difficulty is rarely the celebration; it is getting everyone to the same table on the same night.",
+    "We usually take somewhere whole — a house, a small hotel, a boat — so the occasion has the run of it, then arrange arrivals, rooms and the main evening around the person whose birthday it is."
+  ],
+  "arrange": [
+    "A whole property for the group, where numbers allow",
+    "Arrivals coordinated from several departure points",
+    "One main evening, planned in detail",
+    "Free days around it, so guests are not managed"
+  ],
+  "countries": [
+    "italy",
+    "scotland",
+    "morocco",
+    "india"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "key": "bucket-list",
+  "title": "Bucket-List Journeys",
+  "group": "Pace",
+  "order": 4,
+  "home": true,
+  "img": "photo-1519659528534-7fd733a832a0",
+  "lede": "The journeys people mean to take for twenty years, finally arranged properly.",
+  "paras": [
+    "Most people have a list: the migration, the Himalaya, a certain train or a certain coast. These trips are usually put off because they seem complicated, and they usually are.",
+    "We take the complicated parts — permits, seasons, access, altitude — off your hands, and make sure the moment you have waited for is not shared with a crowd."
+  ],
+  "arrange": [
+    "Permits and access arranged well ahead",
+    "Timing set for the best of the season",
+    "Private access where it exists",
+    "The surrounding days planned as carefully as the highlight"
+  ],
+  "countries": [
+    "kenya-tanzania",
+    "bhutan",
+    "patagonia",
+    "peru"
+  ],
+  "homeOrder": 5
+}

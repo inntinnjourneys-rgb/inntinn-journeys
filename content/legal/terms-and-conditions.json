@@ -1,0 +1,126 @@
+{
+  "slug": "terms-and-conditions",
+  "title": "Terms & Conditions",
+  "order": 2,
+  "updated": "2026-11-30",
+  "flag": "Draft pending legal review",
+  "summary": "The terms on which you may use the Inntinn Journeys website.",
+  "body": [
+    {
+      "kind": "h2",
+      "text": "1. About these terms"
+    },
+    {
+      "kind": "p",
+      "text": "These terms govern your use of inntinnjourneys.com. By using the website you agree to them. Journeys we arrange for you are governed separately by our Booking Conditions, and our handling of personal data by our Privacy Policy."
+    },
+    {
+      "kind": "h2",
+      "text": "2. Who we are"
+    },
+    {
+      "kind": "p",
+      "text": "[Legal entity name], trading as Inntinn Journeys, registered office [Registered office address], CIN [CIN], GSTIN [GSTIN]. You can reach us at care@inntinnjourneys.com."
+    },
+    {
+      "kind": "h2",
+      "text": "3. Who may use the website"
+    },
+    {
+      "kind": "p",
+      "text": "You must be at least 18 years old and able to enter into a binding contract under the Indian Contract Act, 1872 to request an invitation or make an enquiry."
+    },
+    {
+      "kind": "h2",
+      "text": "4. Using the website properly"
+    },
+    {
+      "kind": "p",
+      "text": "You agree not to:"
+    },
+    {
+      "kind": "list",
+      "text": "Use the website for any unlawful purpose or in breach of these terms\nCopy, scrape or harvest content or data from the website by automated means\nIntroduce malicious code, attempt to gain unauthorised access, or interfere with the website’s operation\nSubmit information that is false, or that belongs to someone else without their permission"
+    },
+    {
+      "kind": "h2",
+      "text": "5. Our content"
+    },
+    {
+      "kind": "p",
+      "text": "The text, design, logos, the Inntinn Journeys name and mark, and other material on the website belong to us or to our licensors and are protected under the Copyright Act, 1957 and the Trade Marks Act, 1999. Photographs of properties belong to their respective owners and are used with permission. You may view and print pages for your own personal use, but you may not reproduce, distribute or commercially exploit any content without our written permission."
+    },
+    {
+      "kind": "h2",
+      "text": "6. Information on the website"
+    },
+    {
+      "kind": "p",
+      "text": "Descriptions of destinations, properties, journeys and services are given in good faith to help you plan. They are not an offer and may change. Availability, inclusions and prices are confirmed only in a written proposal or booking confirmation from us. Photographs are illustrative."
+    },
+    {
+      "kind": "h2",
+      "text": "7. Invitations and membership"
+    },
+    {
+      "kind": "p",
+      "text": "Membership of the Inntinn Circle is by application and by introduction. Submitting a request does not create a membership or a booking. Where membership is offered, its terms, benefits and any fee will be set out in writing before you join, and will form a separate agreement."
+    },
+    {
+      "kind": "h2",
+      "text": "8. Links and third-party content"
+    },
+    {
+      "kind": "p",
+      "text": "The website may link to, or embed content from, third parties such as YouTube and partner websites. We do not control that content and are not responsible for it, and your use of it is governed by the third party’s own terms."
+    },
+    {
+      "kind": "h2",
+      "text": "9. Our responsibility"
+    },
+    {
+      "kind": "p",
+      "text": "We work to keep the website accurate and available, but we provide it on an “as is” basis and cannot promise that it will be uninterrupted or error-free. To the extent permitted by law, we are not liable for any indirect or consequential loss arising from your use of the website. Nothing in these terms excludes or limits any liability that cannot be excluded under Indian law, or affects your rights under the Consumer Protection Act, 2019."
+    },
+    {
+      "kind": "h2",
+      "text": "10. Electronic communications"
+    },
+    {
+      "kind": "p",
+      "text": "You agree that communications we send you electronically satisfy any legal requirement that they be in writing, as permitted by the Information Technology Act, 2000."
+    },
+    {
+      "kind": "h2",
+      "text": "11. Grievances"
+    },
+    {
+      "kind": "p",
+      "text": "If you have a complaint about the website or its content, please contact our Grievance Officer:"
+    },
+    {
+      "kind": "list",
+      "text": "Grievance Officer: [Name], [Designation]\nEmail: care@inntinnjourneys.com\nTelephone: [Number]\nAddress: [Registered office address]\nHours: [Monday to Friday, 10:00 to 18:00 IST]"
+    },
+    {
+      "kind": "p",
+      "text": "We will acknowledge your complaint within [48 hours] and aim to resolve it within [one month]."
+    },
+    {
+      "kind": "h2",
+      "text": "12. Governing law"
+    },
+    {
+      "kind": "p",
+      "text": "These terms are governed by the laws of India. Subject to your rights to approach a Consumer Disputes Redressal Commission, the courts at [New Delhi] have exclusive jurisdiction."
+    },
+    {
+      "kind": "h2",
+      "text": "13. Changes to these terms"
+    },
+    {
+      "kind": "p",
+      "text": "We may update these terms from time to time. The date at the top shows when they last changed. Continuing to use the website after a change means you accept the updated terms."
+    }
+  ]
+}

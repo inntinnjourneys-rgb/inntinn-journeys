@@ -1,0 +1,25 @@
+{
+  "key": "festival-tickets",
+  "title": "Festivals & Seasons",
+  "group": "Access",
+  "order": 4,
+  "img": "photo-1415045384817-2f9cf7f2ed79",
+  "lede": "Being there when a place is most alive, without the scramble for a view.",
+  "paras": [
+    "Festivals, seasons and events fill a place’s best rooms quickly and make every arrangement harder. Dates are often set late, by lunar calendars or local decision.",
+    "We track the dates as they are announced, secure rooms and access early, and plan the days around the event so you see it properly rather than from the back of a crowd."
+  ],
+  "arrange": [
+    "Event dates tracked as they are announced",
+    "Rooms secured early, in the right place",
+    "Good access to the event itself",
+    "Quiet days planned either side"
+  ],
+  "countries": [
+    "bhutan",
+    "ladakh",
+    "india",
+    "scotland"
+  ],
+  "cta": "Tell us the event or the season, and we will plan around it."
+}

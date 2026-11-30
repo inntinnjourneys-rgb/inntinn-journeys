@@ -1,0 +1,25 @@
+{
+  "key": "just-the-two-of-you",
+  "title": "Just the Two of You",
+  "group": "Company",
+  "order": 2,
+  "home": false,
+  "img": "photo-1778455378601-0ec1f1cd2e62",
+  "lede": "Travel for two, without it needing to be an occasion.",
+  "paras": [
+    "Some of the best trips we plan are simply two people with a week and nothing in particular to celebrate. The brief is usually about pace and privacy more than any one place.",
+    "We keep the number of stops low, choose properties small enough to feel private, and leave room for the day to change its mind."
+  ],
+  "arrange": [
+    "Small properties rather than large resorts",
+    "Two stops at most in a week",
+    "Private transfers throughout",
+    "Space in the day left deliberately empty"
+  ],
+  "countries": [
+    "sri-lanka",
+    "himachal",
+    "morocco",
+    "france"
+  ]
+}

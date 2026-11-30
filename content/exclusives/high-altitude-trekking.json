@@ -1,0 +1,25 @@
+{
+  "key": "high-altitude-trekking",
+  "title": "High-Altitude Trekking",
+  "group": "Expedition",
+  "order": 3,
+  "img": "photo-1415045384817-2f9cf7f2ed79",
+  "lede": "The high places on foot, paced so the altitude adds to the experience rather than spoiling it.",
+  "paras": [
+    "Trekking at altitude rewards patience and punishes haste. The routes that go well build acclimatisation into every day, with sleeping heights rising slowly.",
+    "We plan the route around the walker rather than the map, use guides who know the trail and the mountain, and keep comfort high wherever the terrain allows."
+  ],
+  "arrange": [
+    "Routes planned around acclimatisation",
+    "Experienced mountain guides and porters",
+    "The best lodges and camps available on the route",
+    "Evacuation plans and insurance checked before departure"
+  ],
+  "countries": [
+    "nepal",
+    "ladakh",
+    "bhutan",
+    "peru"
+  ],
+  "cta": "Tell us how high, how long and how fit, and we will plan the route."
+}

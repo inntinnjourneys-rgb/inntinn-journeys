@@ -1,0 +1,166 @@
+{
+  "slug": "privacy-policy",
+  "title": "Privacy Policy",
+  "order": 1,
+  "updated": "2026-11-30",
+  "flag": "Draft pending legal review",
+  "summary": "How Inntinn Journeys collects, uses, shares and protects your personal data, and the rights you have over it under Indian law.",
+  "body": [
+    {
+      "kind": "h2",
+      "text": "1. Who we are"
+    },
+    {
+      "kind": "p",
+      "text": "[Legal entity name], trading as Inntinn Journeys (“Inntinn Journeys“, “we“, “us“), with its registered office at [Registered office address], CIN [CIN], operates the website inntinnjourneys.com. For the personal data described in this policy, we are the Data Fiduciary under the Digital Personal Data Protection Act, 2023 (“DPDP Act“)."
+    },
+    {
+      "kind": "p",
+      "text": "We have written this policy to the standard of the DPDP Act and the Digital Personal Data Protection Rules, 2025. We also comply with the Information Technology Act, 2000 and the Information Technology (Reasonable Security Practices and Procedures and Sensitive Personal Data or Information) Rules, 2011, to the extent they continue to apply."
+    },
+    {
+      "kind": "h2",
+      "text": "2. What this policy covers"
+    },
+    {
+      "kind": "p",
+      "text": "This policy applies when you visit our website, request an invitation, send us an enquiry, ask us to plan or book a journey, become a member where membership is offered, or receive communications from us."
+    },
+    {
+      "kind": "h2",
+      "text": "3. The personal data we collect"
+    },
+    {
+      "kind": "p",
+      "text": "Information you give us directly:"
+    },
+    {
+      "kind": "list",
+      "text": "Your name, email address, telephone and WhatsApp number\nThe details of your request: approximate dates, the number of people travelling, the kind of journey and anything else you choose to tell us\nWhen we plan and book a journey: the names, dates of birth, nationalities and passport details of each traveller, visa and permit information, PAN where the law requires it, loyalty programme numbers, dietary requirements, accessibility needs and emergency contacts\nHealth information you choose to share with us, for example to plan around altitude, mobility or a medical condition. We use it only for that purpose and only with your explicit consent\nPayment information. Card and bank payments are processed by our payment providers; we do not store full card numbers"
+    },
+    {
+      "kind": "p",
+      "text": "Information about other people. When you give us details of other travellers, you confirm that you have their permission to do so and that you have told them about this policy."
+    },
+    {
+      "kind": "p",
+      "text": "Information collected automatically. Our hosting provider keeps routine server logs, such as IP address, browser type, pages requested and the time of the request, for security and to keep the website working. We do not currently use analytics or advertising trackers. See our Cookie Policy."
+    },
+    {
+      "kind": "h2",
+      "text": "4. Why we use your personal data"
+    },
+    {
+      "kind": "p",
+      "text": "We process your personal data on the basis of your consent, or for a legitimate use permitted under section 7 of the DPDP Act, such as complying with a legal obligation. We use it to:"
+    },
+    {
+      "kind": "list",
+      "text": "Respond to your invitation request or enquiry\nPlan, book and manage your journey, including sharing the necessary details with the suppliers who provide the services\nTake payments, issue invoices and meet our tax obligations, including GST and tax collected at source on overseas tour packages\nStay in touch with you before and during your journey, and help in an emergency\nMeet our legal and regulatory obligations, and establish or defend legal claims\nWith your separate consent, send you occasional letters from our Journal and news we think you would want. You can withdraw this consent at any time"
+    },
+    {
+      "kind": "p",
+      "text": "We collect only the personal data we need for these purposes, and we do not use it for a new purpose without telling you and, where required, asking for your consent."
+    },
+    {
+      "kind": "h2",
+      "text": "5. Who we share it with"
+    },
+    {
+      "kind": "p",
+      "text": "We share personal data only where we need to, and never sell it. Recipients include:"
+    },
+    {
+      "kind": "list",
+      "text": "Suppliers who provide your journey: hotels, lodges, airlines, rail and transport operators, guides and local partners. They use your data under their own terms and privacy policies, and many are located outside India\nPayment processors and banks\nService providers who act on our instructions, such as website hosting, email, cloud storage and customer management systems, under written contracts that require them to protect your data\nGovernment, immigration, tax and law-enforcement authorities where the law requires it\nOur professional advisers, and any successor to our business if it is sold or restructured, subject to the same protections"
+    },
+    {
+      "kind": "h2",
+      "text": "6. Transfers outside India"
+    },
+    {
+      "kind": "p",
+      "text": "Arranging a journey abroad necessarily involves sending traveller details to suppliers in the countries you visit. Section 16 of the DPDP Act permits this, except to any country the Central Government restricts by notification. We will comply with any such restriction and with any additional requirements prescribed under the Rules."
+    },
+    {
+      "kind": "h2",
+      "text": "7. How long we keep it"
+    },
+    {
+      "kind": "p",
+      "text": "We keep personal data only for as long as the purpose for which it was collected is being served, and then erase it, unless the law requires us to keep it for longer. In particular:"
+    },
+    {
+      "kind": "list",
+      "text": "Enquiries that do not lead to a booking: [24 months] after our last contact with you\nBooking, invoicing and tax records: [eight years], as required by tax and company law\nSecurity and server logs: at least [one year], as the DPDP Rules require\nMarketing preferences: until you withdraw your consent"
+    },
+    {
+      "kind": "p",
+      "text": "Where the Rules require it, we will tell you before erasing data that we hold on the basis of your consent."
+    },
+    {
+      "kind": "h2",
+      "text": "8. How we protect it"
+    },
+    {
+      "kind": "p",
+      "text": "We use reasonable security safeguards to protect personal data, including encryption in transit, access controls, restricted staff access and written contracts with our service providers. If a personal data breach occurs, we will inform you and the Data Protection Board of India as the DPDP Act and Rules require."
+    },
+    {
+      "kind": "h2",
+      "text": "9. Your rights"
+    },
+    {
+      "kind": "p",
+      "text": "Under the DPDP Act you have the right to:"
+    },
+    {
+      "kind": "list",
+      "text": "Obtain a summary of the personal data we hold about you and the processing we carry out\nHave inaccurate or incomplete data corrected, completed or updated\nHave your data erased once it is no longer needed, unless we must keep it by law\nWithdraw your consent at any time, as easily as you gave it. Withdrawal does not affect processing already carried out, but it may mean we can no longer provide a service\nHave your grievances addressed by us\nNominate another person to exercise your rights if you die or become incapable"
+    },
+    {
+      "kind": "p",
+      "text": "To exercise any of these rights, write to our Grievance Officer using the details in section 12. We will respond within [30 days], or within any shorter period the Rules prescribe. We may need to verify your identity before we act on a request."
+    },
+    {
+      "kind": "h2",
+      "text": "10. Children"
+    },
+    {
+      "kind": "p",
+      "text": "Our website and services are not directed at people under 18. Where a journey includes children, we process their personal data only with the verifiable consent of a parent or lawful guardian, and we do not track, monitor the behaviour of, or direct targeted advertising at children."
+    },
+    {
+      "kind": "h2",
+      "text": "11. Marketing"
+    },
+    {
+      "kind": "p",
+      "text": "We send marketing communications only with your consent. Every message includes a simple way to unsubscribe, and you can also write to us at any time."
+    },
+    {
+      "kind": "h2",
+      "text": "12. Grievance Officer"
+    },
+    {
+      "kind": "p",
+      "text": "If you have a question or a complaint about how we handle your personal data, please contact:"
+    },
+    {
+      "kind": "list",
+      "text": "Grievance Officer: [Name], [Designation]\nEmail: care@inntinnjourneys.com\nTelephone: [Number]\nAddress: [Registered office address]\nHours: [Monday to Friday, 10:00 to 18:00 IST]"
+    },
+    {
+      "kind": "p",
+      "text": "We will acknowledge your complaint within [48 hours] and aim to resolve it within [one month]. If you are not satisfied with our response, you may complain to the Data Protection Board of India."
+    },
+    {
+      "kind": "h2",
+      "text": "13. Changes to this policy"
+    },
+    {
+      "kind": "p",
+      "text": "We may update this policy from time to time. The date at the top shows when it last changed. If we make a material change, we will tell you before it takes effect."
+    }
+  ]
+}

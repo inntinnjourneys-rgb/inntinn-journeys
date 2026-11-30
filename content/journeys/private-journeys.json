@@ -1,0 +1,26 @@
+{
+  "key": "private-journeys",
+  "title": "Private Journeys",
+  "group": "Company",
+  "order": 1,
+  "home": true,
+  "img": "photo-1522255272218-7ac5249be344",
+  "lede": "A blank page, one point of contact, and an itinerary that exists for nobody else.",
+  "paras": [
+    "A private journey starts with a conversation rather than a brochure. We ask how you like to travel, what you have done before and what you would rather not repeat, and design from there.",
+    "Everything is held for you alone: your own vehicles and guides, rooms chosen for the people travelling, and one person on our side who knows the whole plan."
+  ],
+  "arrange": [
+    "An itinerary built from first principles",
+    "Private vehicles, guides and transfers throughout",
+    "One dedicated contact before and during travel",
+    "Changes handled while you are away"
+  ],
+  "countries": [
+    "india",
+    "bhutan",
+    "kenya-tanzania",
+    "italy"
+  ],
+  "homeOrder": 1
+}

@@ -1,0 +1,25 @@
+{
+  "key": "slow-single-base",
+  "title": "Slow & Single-Base",
+  "group": "Pace",
+  "order": 1,
+  "home": false,
+  "img": "https://images.squarespace-cdn.com/content/v1/5873354420099ec947da1d0a/1622023231820-YOMSBK55SBRZDBSKK5E8/The+Lodge+at+Wah.jpg",
+  "lede": "One place, a week, and the discovery that it was enough.",
+  "paras": [
+    "The trips members describe most fondly are often the ones with the fewest moves. A week in one house lets a place become familiar: the walk you take every morning, the table you come back to.",
+    "We choose a base with enough within reach to fill as many days as you like, and none of them require packing."
+  ],
+  "arrange": [
+    "One base for the whole stay",
+    "Day journeys out, back each evening",
+    "Houses or small properties with staff",
+    "A local guide on call rather than on a schedule"
+  ],
+  "countries": [
+    "himachal",
+    "scotland",
+    "italy",
+    "sri-lanka"
+  ]
+}

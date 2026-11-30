@@ -1,0 +1,25 @@
+{
+  "key": "after-hours-access",
+  "title": "After-Hours Access",
+  "group": "Access",
+  "order": 1,
+  "img": "photo-1630587148265-761cbd139043",
+  "lede": "The great rooms of the world, without the crowd.",
+  "paras": [
+    "Many museums, galleries, palaces and chapels can be opened privately before or after public hours, for a fee and with enough notice. It is the single biggest difference to how those places feel.",
+    "We make the request months ahead, pair the visit with a specialist guide, and fit it into the day so you are never rushing to or from it."
+  ],
+  "arrange": [
+    "Private openings before or after public hours",
+    "Specialist guides for each collection",
+    "Requests made months in advance",
+    "Visits fitted into an unhurried day"
+  ],
+  "countries": [
+    "italy",
+    "france",
+    "india",
+    "morocco"
+  ],
+  "cta": "Tell us what you would most like to see, and we will make the request."
+}

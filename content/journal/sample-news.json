@@ -1,0 +1,17 @@
+{
+  "slug": "sample-news",
+  "title": "News from Inntinn Journeys",
+  "category": "News",
+  "date": "2026-09-05",
+  "author": "Inntinn Journeys Editorial",
+  "flag": "Sample entry — replace in the CMS",
+  "hero": "photo-1517846875602-2371528547d4",
+  "excerpt": "Announcements, openings and changes we think members should know about.",
+  "related": [],
+  "body": [
+    {
+      "kind": "p",
+      "text": "Replace this entry with a news item: a new destination, a property opening, a change to access or seasons, or news about the Circle."
+    }
+  ]
+}

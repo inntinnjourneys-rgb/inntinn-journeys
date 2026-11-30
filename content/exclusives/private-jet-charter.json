@@ -1,0 +1,25 @@
+{
+  "key": "private-jet-charter",
+  "title": "Private Jet Charter",
+  "group": "Private",
+  "order": 1,
+  "img": "photo-1474302770737-173ee21bab63",
+  "lede": "Your schedule, your airfields, and the hours given back that scheduled flights take away.",
+  "paras": [
+    "Charter makes most sense where scheduled connections are poor, or where a group is large enough to share the cost: remote airstrips, several stops in a few days, or a family travelling together. We arrange aircraft sized to the trip, not the other way round.",
+    "We handle routing, permits, catering and ground transfers, and keep one point of contact for any change on the day."
+  ],
+  "arrange": [
+    "Aircraft matched to group size and range",
+    "Routing, permits and slot requests handled",
+    "Ground transfers waiting at the aircraft",
+    "Changes managed on the day"
+  ],
+  "countries": [
+    "india",
+    "maldives",
+    "kenya-tanzania",
+    "morocco"
+  ],
+  "cta": "Tell us the route and the dates, and we will come back with options."
+}

@@ -1,0 +1,25 @@
+{
+  "key": "family-gatherings",
+  "title": "Family Gatherings",
+  "group": "Occasion",
+  "order": 6,
+  "home": false,
+  "img": "photo-1551882547-ff40c63fe5fa",
+  "lede": "Several generations, one place, and the hard part is everyone being glad they came.",
+  "paras": [
+    "A family gathering asks one place to suit grandparents, small children and everyone between, often travelling from several countries. That rules out most hotels and favours houses and estates taken whole.",
+    "We plan the shared moments carefully and leave everything else loose. Mornings belong to whoever wants them, one meal a day is together, and nobody is required at anything."
+  ],
+  "arrange": [
+    "Houses and estates taken whole, with staff",
+    "Rooms allocated with the youngest and oldest in mind",
+    "One shared meal a day, the rest optional",
+    "Activities for children that do not need the parents"
+  ],
+  "countries": [
+    "scotland",
+    "italy",
+    "india",
+    "kenya-tanzania"
+  ]
+}

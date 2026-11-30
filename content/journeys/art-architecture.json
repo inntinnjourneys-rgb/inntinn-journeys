@@ -1,0 +1,25 @@
+{
+  "key": "art-architecture",
+  "title": "Art & Architecture",
+  "group": "Interest",
+  "order": 4,
+  "home": false,
+  "img": "photo-1760261799672-2469a6c4c6f3",
+  "lede": "Many great collections can be seen privately, out of hours, if someone asks early enough.",
+  "paras": [
+    "The difference between seeing a fresco and queueing for one is usually a request made months in advance. Many galleries, chapels and private collections open outside public hours by arrangement.",
+    "We pair those openings with someone who can explain what you are looking at, and keep the visits per day low enough that the last one is still a pleasure."
+  ],
+  "arrange": [
+    "Private and out-of-hours openings where available",
+    "Specialist guides rather than general ones",
+    "No more than two major visits in a day",
+    "Stays chosen for the building itself"
+  ],
+  "countries": [
+    "italy",
+    "france",
+    "india",
+    "morocco"
+  ]
+}

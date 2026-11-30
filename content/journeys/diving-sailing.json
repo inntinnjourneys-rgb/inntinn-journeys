@@ -1,0 +1,25 @@
+{
+  "key": "diving-sailing",
+  "title": "Diving & Sailing",
+  "group": "Interest",
+  "order": 5,
+  "home": false,
+  "img": "photo-1523496922380-91d5afba98a3",
+  "lede": "The sea decides most of this, so the plan has to leave room for it.",
+  "paras": [
+    "Good diving and good sailing depend on season, current and wind, which vary enormously between places that look identical on a map. Getting the month right matters more than the hotel.",
+    "We match the water to your experience honestly, hold a boat or guide for the whole stay rather than by the day, and plan the land around it."
+  ],
+  "arrange": [
+    "Season and conditions checked before dates are fixed",
+    "A dedicated boat or guide for the stay",
+    "Itineraries matched to certification and experience",
+    "Rest days between dives or passages"
+  ],
+  "countries": [
+    "maldives",
+    "indonesia",
+    "thailand",
+    "scotland"
+  ]
+}

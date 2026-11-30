@@ -1,0 +1,26 @@
+{
+  "key": "second-honeymoons",
+  "title": "Second Honeymoons",
+  "group": "Occasion",
+  "order": 2,
+  "home": true,
+  "img": "photo-1513279922550-250c2129b13a",
+  "lede": "Usually planned by people who know exactly what they did not enjoy the first time.",
+  "paras": [
+    "A second honeymoon tends to come years in, with more time, firmer opinions and less patience for being shown around. That makes it easier to plan well: the brief is sharper.",
+    "We lean towards places with a single strong reason to be there — a table, a view, a stretch of coast — and leave the rest of the day open."
+  ],
+  "arrange": [
+    "A house or suite with staff, rather than a busy resort",
+    "One exceptional dinner at each stop, booked well ahead",
+    "Generous gaps in the schedule, on purpose",
+    "A return to somewhere from the first honeymoon, if that is the point"
+  ],
+  "countries": [
+    "italy",
+    "france",
+    "maldives",
+    "morocco"
+  ],
+  "homeOrder": 4
+}

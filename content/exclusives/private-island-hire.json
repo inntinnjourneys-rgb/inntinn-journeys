@@ -1,0 +1,25 @@
+{
+  "key": "private-island-hire",
+  "title": "Private Island Hire",
+  "group": "Buyouts",
+  "order": 3,
+  "img": "https://images.pexels.com/photos/3320032/pexels-photo-3320032.jpeg",
+  "lede": "An island with nobody else on it, which removes the only real limit of a beach holiday.",
+  "paras": [
+    "The one drawback of most island resorts is sharing them. For a large enough group, hiring a small island whole is frequently less expensive than the equivalent villas on a bigger one.",
+    "We find islands suited to the group’s size and interests, and arrange transfers, staff and everything else so that the island runs around you."
+  ],
+  "arrange": [
+    "Small islands available for exclusive hire",
+    "Seaplane or boat transfers arranged",
+    "Staff, dining and watersports on the island",
+    "Dive and excursion guides as wanted"
+  ],
+  "countries": [
+    "maldives",
+    "indonesia",
+    "thailand",
+    "sri-lanka"
+  ],
+  "cta": "Tell us the size of the group, and we will tell you which islands fit."
+}

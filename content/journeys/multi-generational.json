@@ -1,0 +1,25 @@
+{
+  "key": "multi-generational",
+  "title": "Multi-generational",
+  "group": "Company",
+  "order": 3,
+  "home": false,
+  "img": "photo-1667987566780-3b31fa5485c8",
+  "lede": "Three generations travelling well together is a matter of rooms, pace and the right amount of time apart.",
+  "paras": [
+    "The trips that work give every generation something of its own: a morning for the grandparents, an activity for the children, an evening for the parents. Shared time is planned, not assumed.",
+    "We favour properties taken whole or with separate wings, keep transfers short for the oldest and youngest, and choose places where everyone can do something different within reach."
+  ],
+  "arrange": [
+    "Houses or wings that give each family some privacy",
+    "Short transfers for the oldest and youngest",
+    "Activities planned by age, not as one block",
+    "A few shared moments, rather than every one"
+  ],
+  "countries": [
+    "kenya-tanzania",
+    "scotland",
+    "italy",
+    "india"
+  ]
+}

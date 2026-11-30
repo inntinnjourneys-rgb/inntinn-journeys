@@ -1,0 +1,190 @@
+{
+  "slug": "booking-conditions",
+  "title": "Booking Conditions",
+  "order": 3,
+  "updated": "2026-11-30",
+  "flag": "Draft pending legal review",
+  "summary": "The conditions that apply when Inntinn Journeys arranges a journey for you. Please read them before you confirm.",
+  "body": [
+    {
+      "kind": "h2",
+      "text": "1. Our role"
+    },
+    {
+      "kind": "p",
+      "text": "Inntinn Journeys designs journeys and arranges the services within them, such as accommodation, flights, rail, transfers, guides and activities, provided by independent suppliers. Unless your confirmation expressly states that we are acting as principal for a package, we act as agent for those suppliers, and your contract for each service is with the supplier, subject to its own terms. We are responsible for arranging your journey with reasonable care and skill."
+    },
+    {
+      "kind": "p",
+      "text": "We may receive commission from suppliers. It does not change the price you pay, and it does not decide what we recommend."
+    },
+    {
+      "kind": "h2",
+      "text": "2. Making a booking"
+    },
+    {
+      "kind": "p",
+      "text": "We will send you a written proposal. Your booking is confirmed when we have received your deposit and issued a written confirmation. The person who makes the booking (the lead traveller) confirms that they are authorised to accept these conditions on behalf of everyone named on it and is responsible for payments."
+    },
+    {
+      "kind": "p",
+      "text": "Please give every traveller’s name exactly as it appears on their passport. Name corrections after tickets are issued may not be possible, or may carry a charge set by the supplier."
+    },
+    {
+      "kind": "h2",
+      "text": "3. Prices"
+    },
+    {
+      "kind": "p",
+      "text": "Prices are quoted in Indian rupees unless stated otherwise. Each proposal states whether GST is included or shown separately. Services priced in a foreign currency may change with exchange rates until they are paid for in full."
+    },
+    {
+      "kind": "p",
+      "text": "After confirmation, we will not increase your price except to pass on new or increased government taxes and levies, fuel surcharges imposed by carriers, or exchange-rate movements on services not yet paid for. We will tell you of any change and the reason for it."
+    },
+    {
+      "kind": "h2",
+      "text": "4. Payment"
+    },
+    {
+      "kind": "list",
+      "text": "Deposit: [X% of the journey price] on confirmation\nBalance: due [X days] before departure\nWhere a supplier requires full payment earlier, for example for a non-refundable rate or a flight ticket, we will tell you at the time of booking"
+    },
+    {
+      "kind": "p",
+      "text": "If payment is not received when due, we may treat the booking as cancelled by you and apply the cancellation charges in section 6."
+    },
+    {
+      "kind": "h2",
+      "text": "5. Taxes on international journeys"
+    },
+    {
+      "kind": "p",
+      "text": "Where we sell you an overseas tour programme package, the law requires us to collect tax at source (TCS) under section 394(1) of the Income-tax Act, 2025, formerly section 206C(1G) of the Income-tax Act, 1961, at the rate in force at the time of payment. That rate is currently [2% of the amount received, without any threshold]. TCS appears as a separate line on your invoice and can be claimed against your income-tax liability; we will issue the TCS certificate the law requires. We need your PAN to collect TCS at the standard rate; without a valid PAN, a higher rate may apply."
+    },
+    {
+      "kind": "p",
+      "text": "International payments are subject to the Foreign Exchange Management Act, 1999 and the Reserve Bank of India’s Liberalised Remittance Scheme, including its annual limit per resident individual."
+    },
+    {
+      "kind": "p",
+      "text": "Some destinations charge their own visitor fees, such as Bhutan’s Sustainable Development Fee. Where these apply, we show them separately and pay them to the relevant authority on your behalf."
+    },
+    {
+      "kind": "h2",
+      "text": "6. If you change or cancel"
+    },
+    {
+      "kind": "p",
+      "text": "Any change or cancellation must be made in writing by the lead traveller. We will try to accommodate changes, but they may carry supplier charges and an administrative fee of [INR X]."
+    },
+    {
+      "kind": "p",
+      "text": "If you cancel, the following charges apply as a percentage of the total journey price, calculated from the date we receive your written notice:"
+    },
+    {
+      "kind": "list",
+      "text": "[More than 60] days before departure: [the deposit]\n[60 to 31] days before departure: [50%]\n[30 to 15] days before departure: [75%]\n[Fewer than 15] days before departure, or failure to travel: [100%]"
+    },
+    {
+      "kind": "p",
+      "text": "Where a supplier’s own terms are non-refundable, for example certain flight fares, peak-season stays, permits or charters, those amounts are not refundable, and we will identify them at the time of booking. Refunds are made to the original method of payment within [14 days] of cancellation, less any amounts that are non-refundable."
+    },
+    {
+      "kind": "h2",
+      "text": "7. If we or a supplier change or cancel"
+    },
+    {
+      "kind": "p",
+      "text": "Occasionally we or a supplier may need to change or cancel arrangements. If a change is significant, we will tell you as soon as possible and you may accept the change, accept a suitable alternative of equivalent or higher standard, or cancel and receive a full refund of all amounts paid for the affected services."
+    },
+    {
+      "kind": "h2",
+      "text": "8. Events beyond our control"
+    },
+    {
+      "kind": "p",
+      "text": "We are not liable for any failure or delay caused by events beyond our reasonable control, including natural disasters, extreme weather, epidemics, war, civil unrest, terrorism, government action, industrial action, airport or airspace closures and the failure of a carrier. Where such an event prevents your journey, we will help you make alternative arrangements and recover any refunds available from suppliers."
+    },
+    {
+      "kind": "h2",
+      "text": "9. Passports, visas, permits and health"
+    },
+    {
+      "kind": "p",
+      "text": "You are responsible for holding a passport valid for at least six months beyond your return, together with the visas, permits and vaccinations your journey requires. Some areas, including parts of Ladakh, Sikkim and other protected regions, need special permits; we can help arrange these where they are part of your journey. We give general information in good faith, but you should check current requirements and advisories with the relevant embassies and the Ministry of External Affairs before travelling. Please tell us about any medical condition that may affect your journey, especially where it involves altitude, remote areas or physical activity."
+    },
+    {
+      "kind": "h2",
+      "text": "10. Travel insurance"
+    },
+    {
+      "kind": "p",
+      "text": "[You must have / We strongly recommend] comprehensive travel insurance covering cancellation, medical treatment, emergency evacuation and repatriation, and any activities in your journey, from the date you book."
+    },
+    {
+      "kind": "h2",
+      "text": "11. Special requests and accessibility"
+    },
+    {
+      "kind": "p",
+      "text": "We will pass special requests to suppliers, but we cannot guarantee them unless we confirm them in writing. Please tell us about any accessibility requirements before you book so that we can advise on suitability."
+    },
+    {
+      "kind": "h2",
+      "text": "12. Activities with inherent risk"
+    },
+    {
+      "kind": "p",
+      "text": "Some journeys include activities such as safari, trekking, diving, sailing, helicopter and light-aircraft flights. These carry inherent risks. You must follow the instructions of guides and operators, and some suppliers will ask you to accept their own terms before taking part."
+    },
+    {
+      "kind": "h2",
+      "text": "13. Your conduct"
+    },
+    {
+      "kind": "p",
+      "text": "You must respect local laws and customs and the rules of the properties and suppliers you visit. If your behaviour endangers or seriously disturbs others, a supplier or we may terminate your arrangements without refund."
+    },
+    {
+      "kind": "h2",
+      "text": "14. Our liability"
+    },
+    {
+      "kind": "p",
+      "text": "We are liable for loss caused by our own negligence in arranging your journey. We are not liable for the acts or omissions of independent suppliers, except where Indian law makes us so. International air carriage is governed by the Carriage by Air Act, 1972 and the international conventions it applies, which may limit a carrier’s liability. To the extent permitted by law, our liability is limited to [the price paid for the affected services]. Nothing in these conditions limits our liability for death or personal injury caused by our negligence, for fraud, or where the law does not allow it to be limited, and nothing affects your rights under the Consumer Protection Act, 2019."
+    },
+    {
+      "kind": "h2",
+      "text": "15. Complaints"
+    },
+    {
+      "kind": "p",
+      "text": "If something goes wrong during your journey, please tell the supplier and us straight away, so that we have the chance to put it right. If it remains unresolved, please write to our Grievance Officer within [30 days] of your return:"
+    },
+    {
+      "kind": "list",
+      "text": "Grievance Officer: [Name], [Designation]\nEmail: care@inntinnjourneys.com\nTelephone: [Number]\nAddress: [Registered office address]\nHours: [Monday to Friday, 10:00 to 18:00 IST]"
+    },
+    {
+      "kind": "p",
+      "text": "We will acknowledge your complaint within [48 hours] and aim to resolve it within [one month]. You may also contact the National Consumer Helpline on 1915, or file a complaint through the e-Daakhil portal."
+    },
+    {
+      "kind": "h2",
+      "text": "16. Your personal data"
+    },
+    {
+      "kind": "p",
+      "text": "We handle your personal data in accordance with our Privacy Policy, including sharing it with the suppliers who provide your journey."
+    },
+    {
+      "kind": "h2",
+      "text": "17. Governing law"
+    },
+    {
+      "kind": "p",
+      "text": "These conditions are governed by the laws of India. Subject to your rights to approach a Consumer Disputes Redressal Commission, the courts at [New Delhi] have exclusive jurisdiction."
+    }
+  ]
+}

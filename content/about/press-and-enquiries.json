@@ -1,0 +1,42 @@
+{
+  "key": "press-and-enquiries",
+  "title": "Press & Enquiries",
+  "group": "Working with us",
+  "order": 3,
+  "img": "photo-1523496922380-91d5afba98a3",
+  "lede": "For journalists, writers and anyone with a question that does not fit elsewhere.",
+  "body": [
+    {
+      "kind": "h2",
+      "text": "Press"
+    },
+    {
+      "kind": "p",
+      "text": "We are glad to help journalists and writers with background, introductions to properties and guides, and comment on travel in the regions we work in. Please write to care@inntinnjourneys.com with your publication, your deadline and what you are working on."
+    },
+    {
+      "kind": "h2",
+      "text": "Images and brand"
+    },
+    {
+      "kind": "p",
+      "text": "Our logo and brand assets are available on request. Photographs of properties belong to their owners, and we can put you in touch with them for permission and credits."
+    },
+    {
+      "kind": "h2",
+      "text": "Partnerships"
+    },
+    {
+      "kind": "p",
+      "text": "For partnership proposals, please write to us with a short description of what you have in mind. We are selective, but we read everything."
+    },
+    {
+      "kind": "h2",
+      "text": "Everything else"
+    },
+    {
+      "kind": "p",
+      "text": "For any other question, the same address reaches us: care@inntinnjourneys.com."
+    }
+  ]
+}

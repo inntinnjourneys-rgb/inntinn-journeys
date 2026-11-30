@@ -1,0 +1,26 @@
+{
+  "key": "honeymoons",
+  "title": "Honeymoons",
+  "group": "Occasion",
+  "order": 1,
+  "home": true,
+  "img": "photo-1633503750131-068cee6ef258",
+  "lede": "The first trip of a marriage should be the one with the fewest decisions in it.",
+  "paras": [
+    "Most honeymoons are planned in the gaps around a wedding, which is why so many end up as a list of famous hotels in the wrong order. We start from how the two of you like to spend a day, and work outwards to the places.",
+    "The usual shape is a slower first half and a still slower second: somewhere with something to see, then somewhere with nothing to do at all. Transfers are kept short, and the last stop is always the quietest."
+  ],
+  "arrange": [
+    "One base for the first half and one for the second, never four",
+    "Rooms chosen for privacy, not only the view",
+    "Arrivals timed for daylight, with no early departures",
+    "Small touches agreed with you in advance, or left entirely to us"
+  ],
+  "countries": [
+    "maldives",
+    "sri-lanka",
+    "kenya-tanzania",
+    "italy"
+  ],
+  "homeOrder": 3
+}

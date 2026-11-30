@@ -1,0 +1,34 @@
+{
+  "key": "our-mark",
+  "title": "Our Mark",
+  "group": "The practice",
+  "order": 2,
+  "img": "photo-1506905925346-21bda4d32df4",
+  "lede": "An i, a j, and if you look closely, a smile.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "Our mark is drawn from the two letters we answer to, the i and j of Inntinn Journeys, set down in a single, unhurried stroke of the hand."
+    },
+    {
+      "kind": "p",
+      "text": "Look once, and you see a monogram. Look again, and it looks back: the two dots become eyes, and the sweep of the j becomes a smile."
+    },
+    {
+      "kind": "h2",
+      "text": "Why it is drawn by hand"
+    },
+    {
+      "kind": "p",
+      "text": "We wanted a mark that felt made rather than manufactured, in the same way we want our journeys to feel considered rather than assembled. A hand-drawn line carries a little of the person who drew it. That seemed right for a business built on knowing people."
+    },
+    {
+      "kind": "h2",
+      "text": "Why the smile"
+    },
+    {
+      "kind": "p",
+      "text": "Because the point of all this care is that someone, somewhere, ends a day of travel quietly happy. The smile is there to remind us of that, and to be found by anyone who looks twice."
+    }
+  ]
+}

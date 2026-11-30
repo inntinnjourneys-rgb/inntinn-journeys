@@ -1,0 +1,25 @@
+{
+  "key": "helicopter-transfers",
+  "title": "Helicopter Transfers",
+  "group": "Private",
+  "order": 2,
+  "img": "photo-1770988966461-5dfb033f8e5f",
+  "lede": "The last leg in, by air, when the road would take most of a day.",
+  "paras": [
+    "In mountain and wilderness regions a short helicopter flight can replace a long drive, and open up places with no road at all. It is also the most weather-dependent thing we arrange.",
+    "We plan every helicopter leg with a ground alternative held in reserve, so a cloudy morning changes the route rather than the trip."
+  ],
+  "arrange": [
+    "Transfers to lodges and remote landing sites",
+    "Scenic flights timed for clear weather",
+    "A ground alternative always held",
+    "Luggage and weight limits planned in advance"
+  ],
+  "countries": [
+    "nepal",
+    "himachal",
+    "canada",
+    "kenya-tanzania"
+  ],
+  "cta": "Tell us where you need to reach, and we will plan the flight and its fallback."
+}

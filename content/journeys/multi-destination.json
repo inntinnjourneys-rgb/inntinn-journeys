@@ -1,0 +1,25 @@
+{
+  "key": "multi-destination",
+  "title": "Multi-destination",
+  "group": "Pace",
+  "order": 2,
+  "home": false,
+  "img": "photo-1768346564233-d71f37bd19b6",
+  "lede": "Several countries in one trip, joined so that the travel days feel like part of it.",
+  "paras": [
+    "Combining places works when the connections are short and the order is right. Done badly, a third of the trip disappears into airports.",
+    "We limit the number of moves, order them so the trip slows down rather than speeds up, and handle every connection ourselves."
+  ],
+  "arrange": [
+    "Two or three stops, rarely more",
+    "An order that ends the trip at its quietest",
+    "Every connection held and watched by us",
+    "Luggage planned around the moves"
+  ],
+  "countries": [
+    "india",
+    "nepal",
+    "bhutan",
+    "sri-lanka"
+  ]
+}

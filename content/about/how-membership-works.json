@@ -1,0 +1,50 @@
+{
+  "key": "how-membership-works",
+  "title": "How Membership Works",
+  "group": "The Circle",
+  "order": 1,
+  "img": "photo-1616207133639-cd5e4db9859f",
+  "lede": "Membership is by application and by introduction. This is how it works, step by step.",
+  "body": [
+    {
+      "kind": "h2",
+      "text": "1. Request an invitation"
+    },
+    {
+      "kind": "p",
+      "text": "Tell us a little about yourself and the kind of travel you have in mind, using the invitation form. An introduction from an existing member is welcome, but not required."
+    },
+    {
+      "kind": "h2",
+      "text": "2. A conversation"
+    },
+    {
+      "kind": "p",
+      "text": "Someone from our team will contact you within two working days to arrange a conversation. It is not a sales call. We want to understand how you like to travel, and you should come away knowing whether we are right for you."
+    },
+    {
+      "kind": "h2",
+      "text": "3. Your first journey"
+    },
+    {
+      "kind": "p",
+      "text": "If we are a good fit, we design a first journey with you. This is usually the best way for both sides to know what working together is like."
+    },
+    {
+      "kind": "h2",
+      "text": "4. Membership"
+    },
+    {
+      "kind": "p",
+      "text": "Membership terms, including any benefits and any fee, are set out in writing before you join, so that you know exactly what you are agreeing to. Nothing is assumed, and nothing is charged without your written agreement."
+    },
+    {
+      "kind": "h2",
+      "text": "What members can expect"
+    },
+    {
+      "kind": "list",
+      "text": "One point of contact who knows your preferences and your journeys\nItineraries designed for you, rather than adapted from a template\nAccess arranged on your behalf where it exists: private openings, whole houses, introductions\nHonest advice, including when we think a plan is wrong"
+    }
+  ]
+}

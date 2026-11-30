@@ -1,0 +1,25 @@
+{
+  "key": "chef-sommelier-tables",
+  "title": "Chef & Sommelier Tables",
+  "group": "Access",
+  "order": 3,
+  "img": "photo-1778694276945-a3ee92331709",
+  "lede": "A table that cannot be booked by anyone else, set somewhere that means something.",
+  "paras": [
+    "Some of the most memorable meals happen away from restaurants entirely: a chef cooking in a vineyard, a sommelier opening bottles in a cellar, a dinner laid in a garden for one evening only.",
+    "We arrange these with people we know and trust, and set them where the meal becomes part of the journey rather than a pause in it."
+  ],
+  "arrange": [
+    "Private chefs and sommeliers by introduction",
+    "Tables in vineyards, gardens, cellars or on the water",
+    "Menus built around the season and the place",
+    "Dietary needs handled in advance"
+  ],
+  "countries": [
+    "france",
+    "italy",
+    "himachal",
+    "morocco"
+  ],
+  "cta": "Tell us the occasion, and we will set the table."
+}

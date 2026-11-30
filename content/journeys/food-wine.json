@@ -1,0 +1,25 @@
+{
+  "key": "food-wine",
+  "title": "Food & Wine",
+  "group": "Interest",
+  "order": 3,
+  "home": false,
+  "img": "photo-1778694276945-a3ee92331709",
+  "lede": "The tables worth travelling for are booked long before the flights are.",
+  "paras": [
+    "The restaurants and cellars that justify a trip take reservations weeks or months ahead, and many of the best producers do not receive visitors without an introduction. The planning starts there.",
+    "We build the route around a handful of fixed points — a table, a cellar, a market day — and keep the days between them slow enough to be hungry again."
+  ],
+  "arrange": [
+    "Key reservations secured before anything else",
+    "Cellar and producer visits by introduction",
+    "Market days and seasons worked into the route",
+    "A driver, so nobody has to stay sober"
+  ],
+  "countries": [
+    "france",
+    "italy",
+    "vietnam",
+    "india"
+  ]
+}

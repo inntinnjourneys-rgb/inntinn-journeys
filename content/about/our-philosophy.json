@@ -1,0 +1,42 @@
+{
+  "key": "our-philosophy",
+  "title": "Our Philosophy",
+  "group": "The practice",
+  "order": 1,
+  "img": "photo-1415045384817-2f9cf7f2ed79",
+  "lede": "Intentional journeys and small circles. Rarity lies not only in places, but in access, perspective and pace.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "We are often asked what Inntinn means. The word comes from Scottish Gaelic and refers to the mind, intention and awareness: the inner compass that shapes how one experiences the world."
+    },
+    {
+      "kind": "p",
+      "text": "At Inntinn Journeys, travel is regarded not as mere movement across geography, but as a deliberate act of perception. We believe the finest journeys begin long before departure, in the quiet formation of curiosity and purpose."
+    },
+    {
+      "kind": "h2",
+      "text": "Access, perspective and pace"
+    },
+    {
+      "kind": "p",
+      "text": "Our philosophy rests on the idea that rarity lies not only in places, but in access, perspective and pace. Anyone can reach a famous place. Fewer people reach it at the right hour, with the right person, without hurrying to the next."
+    },
+    {
+      "kind": "p",
+      "text": "So we favour intimacy over scale, depth over display, and the cultivated experience over the merely spectacular. Each itinerary is crafted to be intentional, thoughtful, personal and enduring."
+    },
+    {
+      "kind": "quote",
+      "text": "Travel, approached with intention, becomes not just a passage through places but a deeper understanding of them, and of oneself."
+    },
+    {
+      "kind": "h2",
+      "text": "Small circles"
+    },
+    {
+      "kind": "p",
+      "text": "We keep our circle small on purpose. It lets us know every member, travel to every place we recommend, and give each journey the attention it deserves. It also means we sometimes say no, which we consider part of the service."
+    }
+  ]
+}

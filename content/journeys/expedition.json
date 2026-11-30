@@ -1,0 +1,25 @@
+{
+  "key": "expedition",
+  "title": "Expedition",
+  "group": "Pace",
+  "order": 3,
+  "home": false,
+  "img": "photo-1509316975850-ff9c5deb0cd9",
+  "lede": "Remote places, reached properly, with the comfort that makes the effort worthwhile.",
+  "paras": [
+    "Expedition travel used to mean choosing between reach and comfort. It no longer has to: the best mobile camps, expedition lodges and small vessels take real standards to places with no road.",
+    "We plan around weather and access windows, build slack into every day, and use the people who know each landscape best."
+  ],
+  "arrange": [
+    "Access windows and weather planned for",
+    "Camps and lodges of a genuine standard",
+    "Specialist guides for each landscape",
+    "Contingency days built into the route"
+  ],
+  "countries": [
+    "ladakh",
+    "patagonia",
+    "kenya-tanzania",
+    "peru"
+  ]
+}

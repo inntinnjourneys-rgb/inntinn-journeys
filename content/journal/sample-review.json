@@ -1,0 +1,25 @@
+{
+  "slug": "sample-review",
+  "title": "A First-Hand Stay",
+  "category": "Reviews",
+  "date": "2026-09-20",
+  "author": "Inntinn Journeys Editorial",
+  "flag": "Sample entry — replace with a review written by whoever stayed",
+  "hero": "photo-1621293954908-907159247fc8",
+  "excerpt": "Reviews on the Journal are written by the person on our side who actually stayed. This entry shows the layout.",
+  "related": [],
+  "body": [
+    {
+      "kind": "p",
+      "text": "Replace this entry with a review written by the person who stayed. Reviews are the most useful thing on the Journal precisely because they are first-hand, so they should never be written from a brochure."
+    },
+    {
+      "kind": "h2",
+      "text": "What a review should cover"
+    },
+    {
+      "kind": "p",
+      "text": "When the stay was, which room, what was genuinely exceptional, what fell short, and — most usefully — who the place suits and who it does not."
+    }
+  ]
+}

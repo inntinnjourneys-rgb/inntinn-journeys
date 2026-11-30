@@ -1,0 +1,55 @@
+{
+  "slug": "himachal-beyond-the-hill-stations",
+  "title": "Himachal Beyond the Hill Stations",
+  "category": "Destinations",
+  "date": "2026-10-28",
+  "author": "Inntinn Journeys Editorial",
+  "hero": "https://images.squarespace-cdn.com/content/v1/5873354420099ec947da1d0a/1581000598888-Y9JZXG63059AGR8I3Q7B/The+Lodge+at+Wah+Drone+Image",
+  "excerpt": "The Kangra Valley, tea gardens below the Dhauladhar, and why one valley for a week beats three for a weekend.",
+  "related": [
+    {
+      "kind": "country",
+      "key": "himachal",
+      "label": "Himachal"
+    },
+    {
+      "kind": "journey",
+      "key": "slow-single-base",
+      "label": "Slow & Single-Base"
+    }
+  ],
+  "body": [
+    {
+      "kind": "p",
+      "text": "Himachal is usually sold through its hill stations, and many visitors leave having seen only the busiest parts of it. The quieter state lies lower down and further west, in the Kangra Valley."
+    },
+    {
+      "kind": "h2",
+      "text": "A valley under a wall of mountains"
+    },
+    {
+      "kind": "p",
+      "text": "The Dhauladhar rises abruptly behind the valley, so the first real Himalayan ridge is in view from almost everywhere. Below it are tea gardens, old towns and villages that see few outsiders."
+    },
+    {
+      "kind": "h2",
+      "text": "Tea, and the houses that came with it"
+    },
+    {
+      "kind": "p",
+      "text": "The tea estates around Palampur are among the oldest in the region. Several of the houses attached to them now take guests, often only one party at a time, with a cook who shops the market each morning."
+    },
+    {
+      "kind": "h2",
+      "text": "One valley, not three"
+    },
+    {
+      "kind": "p",
+      "text": "Distances look short on the map and are long on the road. The trips that work best stay in one valley for the week and walk from the door rather than driving to trailheads."
+    },
+    {
+      "kind": "p",
+      "text": "Spring and autumn are the best windows. The monsoon closes the higher valleys for much of the summer, and winter closes the passes."
+    }
+  ]
+}

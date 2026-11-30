@@ -1,0 +1,25 @@
+{
+  "key": "wellness-ayurveda",
+  "title": "Wellness & Ayurveda",
+  "group": "Interest",
+  "order": 2,
+  "home": false,
+  "img": "photo-1549294413-26f195200c16",
+  "lede": "Wellness travel works when it is treated as a programme, not as a spa attached to a holiday.",
+  "paras": [
+    "The serious ayurvedic and wellness retreats run structured programmes over a fortnight or more, with consultations at the start and a routine set by practitioners. Short stays rarely do much beyond rest.",
+    "We help match the programme to what you want from it, and plan the days either side so you are not arriving exhausted or leaving straight into a long journey."
+  ],
+  "arrange": [
+    "Retreats chosen for their programme, not their pool",
+    "Stays long enough for the programme to work",
+    "A quiet arrival and departure either side",
+    "Practical notes on diet and routine before you go"
+  ],
+  "countries": [
+    "india",
+    "sri-lanka",
+    "uttarakhand",
+    "bhutan"
+  ]
+}

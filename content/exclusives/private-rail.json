@@ -1,0 +1,25 @@
+{
+  "key": "private-rail",
+  "title": "Private Rail Carriages",
+  "group": "Private",
+  "order": 4,
+  "img": "photo-1777994404844-a7da5d98a58d",
+  "lede": "Some of the best journeys in the region are by train, and better still with the carriage to yourselves.",
+  "paras": [
+    "Hill railways and heritage lines run through landscapes roads cannot match, but the regular services are often crowded. Where it is possible, a reserved or private carriage changes the experience entirely.",
+    "We arrange the reservation, the transfers at each end and someone to look after the luggage, so the journey is the part you remember."
+  ],
+  "arrange": [
+    "Reserved or private carriages where available",
+    "Transfers and porterage at both ends",
+    "Journeys timed for the best of the light",
+    "Food and comforts on board where permitted"
+  ],
+  "countries": [
+    "sri-lanka",
+    "india",
+    "himachal",
+    "peru"
+  ],
+  "cta": "Tell us the journey you have in mind, and we will see what can be held."
+}

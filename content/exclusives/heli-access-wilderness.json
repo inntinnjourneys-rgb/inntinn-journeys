@@ -1,0 +1,25 @@
+{
+  "key": "heli-access-wilderness",
+  "title": "Fly-in Wilderness",
+  "group": "Expedition",
+  "order": 2,
+  "img": "photo-1506905925346-21bda4d32df4",
+  "lede": "Wilderness lodges with no road in, reached by air.",
+  "paras": [
+    "Some of the most remarkable places to stay have no road access at all. A floatplane or helicopter is the only way in, which is rather the point of them.",
+    "We arrange the flights with the lodge, plan around weather and weight limits, and keep a fallback ready in case the conditions do not cooperate."
+  ],
+  "arrange": [
+    "Fly-in lodges and remote camps",
+    "Floatplane and helicopter access arranged",
+    "Weather contingencies planned in",
+    "Luggage and weight limits handled ahead"
+  ],
+  "countries": [
+    "canada",
+    "patagonia",
+    "kenya-tanzania",
+    "nepal"
+  ],
+  "cta": "Tell us how far from the road you would like to be."
+}

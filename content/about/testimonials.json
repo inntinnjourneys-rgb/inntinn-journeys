@@ -1,0 +1,14 @@
+{
+  "key": "testimonials",
+  "title": "Testimonials",
+  "group": "The Circle",
+  "order": 4,
+  "img": "photo-1561501900-3701fa6a0864",
+  "lede": "In the words of the people who have travelled with us.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "Every testimonial on this page comes from someone who travelled with us and agreed, in writing, for their words to be published here. We do not edit what they say beyond shortening it, and we do not publish anything we have not been given."
+    }
+  ]
+}

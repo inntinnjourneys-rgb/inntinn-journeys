@@ -1,0 +1,26 @@
+{
+  "key": "marriage-proposals",
+  "title": "Marriage Proposals",
+  "group": "Occasion",
+  "order": 3,
+  "home": true,
+  "img": "photo-1763129636696-0bda22154cf7",
+  "lede": "The question takes four seconds. Everything around it takes planning nobody else should see.",
+  "paras": [
+    "A proposal fails on logistics far more often than on nerve: the wrong light, a crowd that arrives early, a ring that cannot leave the safe at the right moment. We take all of that off your hands.",
+    "We find the place, hold it privately at the right hour, brief a photographer to stay out of sight until needed, and have something waiting afterwards. The person being asked should suspect nothing until it is happening."
+  ],
+  "arrange": [
+    "A private setting, held for the hour that matters",
+    "A photographer briefed to stay out of sight",
+    "A plan for the weather, decided in advance",
+    "A celebration arranged for immediately afterwards"
+  ],
+  "countries": [
+    "bhutan",
+    "scotland",
+    "italy",
+    "maldives"
+  ],
+  "homeOrder": 2
+}

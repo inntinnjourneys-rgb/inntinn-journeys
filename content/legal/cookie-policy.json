@@ -1,0 +1,70 @@
+{
+  "slug": "cookie-policy",
+  "title": "Cookie Policy",
+  "order": 4,
+  "updated": "2026-11-30",
+  "flag": "Draft pending legal review",
+  "summary": "What our website stores on your device, and the third-party services it connects to.",
+  "body": [
+    {
+      "kind": "h2",
+      "text": "1. What cookies are"
+    },
+    {
+      "kind": "p",
+      "text": "Cookies are small text files a website places on your device. Similar technologies, such as local storage, work in much the same way. This policy explains what our website uses."
+    },
+    {
+      "kind": "h2",
+      "text": "2. What we use"
+    },
+    {
+      "kind": "p",
+      "text": "Our website does not currently use analytics, advertising or tracking cookies, and it does not build a profile of you."
+    },
+    {
+      "kind": "p",
+      "text": "If you are one of our staff and sign in to edit the website, your browser stores a sign-in token so that you stay logged in. Visitors who do not sign in are not affected."
+    },
+    {
+      "kind": "h2",
+      "text": "3. Third-party services"
+    },
+    {
+      "kind": "p",
+      "text": "To display the website, your browser connects to some third-party services. When it does, those services receive your IP address and basic technical information:"
+    },
+    {
+      "kind": "list",
+      "text": "Google Fonts, which provides the typefaces used on the website\nImage hosting services, including Unsplash and the image servers of the properties we feature\nYouTube, but only if you choose to play a film. We use YouTube’s privacy-enhanced mode, so nothing loads from YouTube until you press play; after that, YouTube’s own privacy policy applies\nNetlify, which hosts the website"
+    },
+    {
+      "kind": "p",
+      "text": "Each of these services handles data under its own privacy policy."
+    },
+    {
+      "kind": "h2",
+      "text": "4. Managing cookies"
+    },
+    {
+      "kind": "p",
+      "text": "You can block or delete cookies through your browser settings. Because we do not use non-essential cookies, blocking them will not affect how the website works for visitors."
+    },
+    {
+      "kind": "h2",
+      "text": "5. If this changes"
+    },
+    {
+      "kind": "p",
+      "text": "If we introduce analytics or any other non-essential cookies, we will update this policy and ask for your consent before setting them."
+    },
+    {
+      "kind": "h2",
+      "text": "6. Contact"
+    },
+    {
+      "kind": "p",
+      "text": "If you have any questions about this policy, please write to care@inntinnjourneys.com."
+    }
+  ]
+}

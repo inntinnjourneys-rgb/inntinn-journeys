@@ -1,0 +1,30 @@
+{
+  "key": "introductions",
+  "title": "Introductions",
+  "group": "The Circle",
+  "order": 3,
+  "img": "photo-1778694276945-a3ee92331709",
+  "lede": "Most new members come to us through someone who already travels with us.",
+  "body": [
+    {
+      "kind": "p",
+      "text": "An introduction from a member is the warmest way to join, and the most common. It tells us something useful before we have even spoken, and it usually means you already have a sense of how we work."
+    },
+    {
+      "kind": "h2",
+      "text": "How an introduction works"
+    },
+    {
+      "kind": "list",
+      "text": "The member tells us your name and how they know you, or simply passes on our details\nYou request an invitation in the usual way, mentioning who introduced you\nWe speak with you ourselves, exactly as we would with anyone else"
+    },
+    {
+      "kind": "p",
+      "text": "An introduction shortens the conversation; it does not replace it. We speak with everyone personally before we design a journey together."
+    },
+    {
+      "kind": "p",
+      "text": "We will only contact someone a member has introduced if that person has agreed to be contacted."
+    }
+  ]
+}

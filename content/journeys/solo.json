@@ -1,0 +1,25 @@
+{
+  "key": "solo",
+  "title": "Solo",
+  "group": "Company",
+  "order": 5,
+  "home": false,
+  "img": "photo-1415045384817-2f9cf7f2ed79",
+  "lede": "Travelling alone should mean freedom, not a supplement and a table by the kitchen.",
+  "paras": [
+    "Solo travellers are often the most demanding and the least well served: single supplements, the worst rooms, and nobody to share an evening with unless they choose to. We plan to avoid all three.",
+    "We choose places where it is easy to be alone or in company, arrange guides who are good company, and keep you in touch with someone on our side throughout."
+  ],
+  "arrange": [
+    "Properties that welcome guests travelling alone",
+    "Guides chosen for company as much as knowledge",
+    "Evenings that can be social or private",
+    "A contact on our side for the whole trip"
+  ],
+  "countries": [
+    "bhutan",
+    "nepal",
+    "himachal",
+    "scotland"
+  ]
+}

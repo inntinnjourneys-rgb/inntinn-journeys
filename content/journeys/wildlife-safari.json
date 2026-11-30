@@ -1,0 +1,25 @@
+{
+  "key": "wildlife-safari",
+  "title": "Wildlife & Safari",
+  "group": "Interest",
+  "order": 1,
+  "home": false,
+  "img": "photo-1759767119566-e7dad33d540b",
+  "lede": "The difference between a good safari and an ordinary one is decided long before the first game drive.",
+  "paras": [
+    "Where you sleep matters more than which lodge has the best reviews. Private conservancies generally allow night drives and walking, and limit the number of vehicles at a sighting; national reserves usually do not.",
+    "We plan around season and movement rather than a fixed route, keep the same guide with you where we can, and pair the wildlife with somewhere quiet at the end."
+  ],
+  "arrange": [
+    "Conservancy camps ahead of reserve lodges",
+    "Your own vehicle and guide, wherever allowed",
+    "Timing set against the migration and calving seasons",
+    "A beach or garden stay to finish"
+  ],
+  "countries": [
+    "kenya-tanzania",
+    "india",
+    "nepal",
+    "sri-lanka"
+  ]
+}

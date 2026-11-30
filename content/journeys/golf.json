@@ -1,0 +1,24 @@
+{
+  "key": "golf",
+  "title": "Golf",
+  "group": "Interest",
+  "order": 7,
+  "home": false,
+  "img": "photo-1771790058742-c1ad2ecf9b6b",
+  "lede": "A golf trip is really a trip with tee times in it, and the rest of the day matters as much.",
+  "paras": [
+    "The courses worth travelling for release tee times on their own schedules and often favour members and their guests. Securing them early shapes everything else.",
+    "We keep golf to the mornings where the party prefers it, and make sure there is something good for anyone in the group who does not play."
+  ],
+  "arrange": [
+    "Tee times secured early on the courses that matter",
+    "Courses within easy reach of the base",
+    "Plans for companions who do not play",
+    "Caddies and equipment carriage arranged"
+  ],
+  "countries": [
+    "scotland",
+    "france",
+    "india"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "key": "city-and-coast",
+  "title": "City & Coast",
+  "group": "Pace",
+  "order": 5,
+  "home": false,
+  "img": "photo-1770185998570-db739db7af47",
+  "lede": "A city at the start, a coast at the end, and the right number of days for each.",
+  "paras": [
+    "The classic pairing works because the halves complement each other: the city for energy, the coast for recovery. It goes wrong when the order is reversed or the city is given too long.",
+    "We put the city first, keep it to two or three nights, and let the coast run as long as you can spare."
+  ],
+  "arrange": [
+    "City first, coast last",
+    "Two or three nights in the city",
+    "Coastal properties chosen for quiet",
+    "One smooth connection between them"
+  ],
+  "countries": [
+    "sri-lanka",
+    "thailand",
+    "vietnam",
+    "morocco"
+  ]
+}
